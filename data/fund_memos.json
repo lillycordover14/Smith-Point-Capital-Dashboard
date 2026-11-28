@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-11-28",
   "memos": {
     "general-catalyst": {
       "name": "General Catalyst",
@@ -157,7 +157,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "sequoia": {
       "name": "Sequoia",
@@ -233,7 +233,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "accel": {
       "name": "Accel",
@@ -409,7 +409,7 @@
           "linkedin": "https://www.linkedin.com/in/andrewbraccia/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "lightspeed": {
       "name": "Lightspeed",
@@ -579,7 +579,7 @@
           "linkedin": "https://www.linkedin.com/in/mignano/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "khosla-ventures": {
       "name": "Khosla Ventures",
@@ -760,7 +760,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "8vc": {
       "name": "8VC",
@@ -789,7 +789,7 @@
           "linkedin": "https://www.linkedin.com/in/drew-oetting-52463337"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "menlo": {
       "name": "Menlo",
@@ -861,20 +861,20 @@
           "linkedin": "https://www.linkedin.com/in/debarghyadas"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "lux-capital": {
       "name": "Lux Capital",
       "overview": "Lux Capital is a New York venture firm managing $7.0B. Its stated focus: Founded in 2000, Lux Capital is a venture capital firm based in New York. The firm seeks t.",
-      "six_months": "Over the last six months we tracked 10 investments and 13 posts/theses from Lux Capital, investing at a steady pace.",
-      "thesis": "The money is concentrated in Enterprise software (6 deals), followed by Crypto & web3 (2 deals), Energy & climate (2 deals). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in Crypto & web3 (onchain finance and infrastructure), so this isn't a one-note fund.",
+      "six_months": "Over the last six months we tracked 9 investments and 13 posts/theses from Lux Capital, investing at selectively.",
+      "thesis": "The money is concentrated in Enterprise software (5 deals), followed by Crypto & web3 (2 deals), Energy & climate (2 deals). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in Crypto & web3 (onchain finance and infrastructure), so this isn't a one-note fund.",
       "how": "By stage, recent checks skew Series A — backing companies right as they scale.",
-      "notable": "Standout recent bets include Cognition ($1.0B), Helion ($465M), 1001 ($30M). Their largest tracked check went to Cognition ($1.0B), a read on where their conviction sits right now.",
+      "notable": "Standout recent bets include Helion ($465M), 1001 ($30M). Their largest tracked check went to Helion ($465M), a read on where their conviction sits right now.",
       "watch": "For Smith Point, the overlap is clearest in Enterprise software. Worth watching: continued concentration in Enterprise software suggests more of the same ahead, while rising Crypto & web3 activity is the emerging tell.",
       "sectors": [
         {
           "name": "Enterprise software",
-          "n": 6
+          "n": 5
         },
         {
           "name": "Crypto & web3",
@@ -886,12 +886,6 @@
         }
       ],
       "bets": [
-        {
-          "company": "Cognition",
-          "amt": "$1.0B",
-          "date": "2026-05-31",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRldhcnlsUGd2VlhMQmVNZmQzaFRJVVBPeG9BNjZWajdvWjRaWEZVV1ZuSFdoS2JDWXlGc1c2SHB4TFVBblVYMEw1Zkx1ZktwVS1FNVBhRk9IUG5HTkREVFZINUs3UmxWTVp6cHotNC03TC0yX19jLTg0RUxFMTlkbV93Q3NPc2NiR29Fc2hHbEY4NUlMVUlnbjY2MzJ6em5JTlY3Wmg3Z29TTlZyNVg5dG9WTE1HVkt4bVlkUE9EVFVRa0xo0gHKAUFVX3lxTE03bm9feDNfOGNkZkkyVy1FOE4tcVgwVnVueWVVak5yTU5UYnVZWkx3QUpTVGZDa185U3FkT2I0ZUkzWlB1MzRGZ3UzaWxkTi1wQlhFUmwyaU12a1NMYVV4XzJoOE9YX2xWakZMMDFrVVBxTmpFVmxDMS01NW12eDBwTWprcnFmaVlOa24tUTJBTGRhb0E2enRuVWlqVXJEWG9UVlVjSWZkUXhPRmR2eHlLdzQwck9qbGRUalVhOXJmdGhRM04xRDA0S1E?oc=5"
-        },
         {
           "company": "Helion",
           "amt": "$465M",
@@ -908,13 +902,8 @@
       "sectors_detail": [
         {
           "name": "Enterprise software",
-          "n": 6,
+          "n": 5,
           "companies": [
-            {
-              "company": "Cognition",
-              "amt": "$1.0B",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRldhcnlsUGd2VlhMQmVNZmQzaFRJVVBPeG9BNjZWajdvWjRaWEZVV1ZuSFdoS2JDWXlGc1c2SHB4TFVBblVYMEw1Zkx1ZktwVS1FNVBhRk9IUG5HTkREVFZINUs3UmxWTVp6cHotNC03TC0yX19jLTg0RUxFMTlkbV93Q3NPc2NiR29Fc2hHbEY4NUlMVUlnbjY2MzJ6em5JTlY3Wmg3Z29TTlZyNVg5dG9WTE1HVkt4bVlkUE9EVFVRa0xo0gHKAUFVX3lxTE03bm9feDNfOGNkZkkyVy1FOE4tcVgwVnVueWVVak5yTU5UYnVZWkx3QUpTVGZDa185U3FkT2I0ZUkzWlB1MzRGZ3UzaWxkTi1wQlhFUmwyaU12a1NMYVV4XzJoOE9YX2xWakZMMDFrVVBxTmpFVmxDMS01NW12eDBwTWprcnFmaVlOa24tUTJBTGRhb0E2enRuVWlqVXJEWG9UVlVjSWZkUXhPRmR2eHlLdzQwck9qbGRUalVhOXJmdGhRM04xRDA0S1E?oc=5"
-            },
             {
               "company": "1001",
               "amt": "$30M",
@@ -969,7 +958,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "boxgroup": {
       "name": "BoxGroup",
@@ -1031,20 +1020,20 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "bain-capital-ventures": {
       "name": "Bain Capital Ventures",
       "overview": "Bain Capital Ventures is a Boston venture firm managing $10.0B. Its stated focus: Founded in 1984, Bain Capital Ventures is a venture capital firm based in San Francisco, C.",
-      "six_months": "Over the last six months we tracked 16 investments and 12 posts/theses from Bain Capital Ventures, investing at a steady pace.",
-      "thesis": "The money is concentrated in Enterprise software (6 deals), followed by Healthcare & bio (4 deals), Legal & compliance (3 deals). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in Healthcare & bio (AI and software reengineering clinical, care-delivery and life-science workflows), so this isn't a one-note fund.",
+      "six_months": "Over the last six months we tracked 15 investments and 11 posts/theses from Bain Capital Ventures, investing at a steady pace.",
+      "thesis": "The money is concentrated in Enterprise software (5 deals), followed by Healthcare & bio (4 deals), Legal & compliance (3 deals). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in Healthcare & bio (AI and software reengineering clinical, care-delivery and life-science workflows), so this isn't a one-note fund.",
       "how": "By stage, recent checks skew Series A — backing companies right as they scale.",
-      "notable": "Standout recent bets include Cognition ($1.0B), Norm AI ($120M), TerraFirma ($115M), Straiker ($64M), Adaptive Innovations ($60M). Their largest tracked check went to Cognition ($1.0B), a read on where their conviction sits right now.",
+      "notable": "Standout recent bets include Norm AI ($120M), TerraFirma ($115M), Straiker ($64M), Adaptive Innovations ($60M), Hera ($27M). Their largest tracked check went to Norm AI ($120M), a read on where their conviction sits right now.",
       "watch": "For Smith Point, the overlap is clearest in Enterprise software, Healthcare & bio, Legal & compliance. Worth watching: continued concentration in Enterprise software suggests more of the same ahead, while rising Healthcare & bio activity is the emerging tell.",
       "sectors": [
         {
           "name": "Enterprise software",
-          "n": 6
+          "n": 5
         },
         {
           "name": "Healthcare & bio",
@@ -1064,12 +1053,6 @@
         }
       ],
       "bets": [
-        {
-          "company": "Cognition",
-          "amt": "$1.0B",
-          "date": "2026-05-31",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRldhcnlsUGd2VlhMQmVNZmQzaFRJVVBPeG9BNjZWajdvWjRaWEZVV1ZuSFdoS2JDWXlGc1c2SHB4TFVBblVYMEw1Zkx1ZktwVS1FNVBhRk9IUG5HTkREVFZINUs3UmxWTVp6cHotNC03TC0yX19jLTg0RUxFMTlkbV93Q3NPc2NiR29Fc2hHbEY4NUlMVUlnbjY2MzJ6em5JTlY3Wmg3Z29TTlZyNVg5dG9WTE1HVkt4bVlkUE9EVFVRa0xo0gHKAUFVX3lxTE03bm9feDNfOGNkZkkyVy1FOE4tcVgwVnVueWVVak5yTU5UYnVZWkx3QUpTVGZDa185U3FkT2I0ZUkzWlB1MzRGZ3UzaWxkTi1wQlhFUmwyaU12a1NMYVV4XzJoOE9YX2xWakZMMDFrVVBxTmpFVmxDMS01NW12eDBwTWprcnFmaVlOa24tUTJBTGRhb0E2enRuVWlqVXJEWG9UVlVjSWZkUXhPRmR2eHlLdzQwck9qbGRUalVhOXJmdGhRM04xRDA0S1E?oc=5"
-        },
         {
           "company": "Norm AI",
           "amt": "$120M",
@@ -1110,13 +1093,8 @@
       "sectors_detail": [
         {
           "name": "Enterprise software",
-          "n": 6,
+          "n": 5,
           "companies": [
-            {
-              "company": "Cognition",
-              "amt": "$1.0B",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRldhcnlsUGd2VlhMQmVNZmQzaFRJVVBPeG9BNjZWajdvWjRaWEZVV1ZuSFdoS2JDWXlGc1c2SHB4TFVBblVYMEw1Zkx1ZktwVS1FNVBhRk9IUG5HTkREVFZINUs3UmxWTVp6cHotNC03TC0yX19jLTg0RUxFMTlkbV93Q3NPc2NiR29Fc2hHbEY4NUlMVUlnbjY2MzJ6em5JTlY3Wmg3Z29TTlZyNVg5dG9WTE1HVkt4bVlkUE9EVFVRa0xo0gHKAUFVX3lxTE03bm9feDNfOGNkZkkyVy1FOE4tcVgwVnVueWVVak5yTU5UYnVZWkx3QUpTVGZDa185U3FkT2I0ZUkzWlB1MzRGZ3UzaWxkTi1wQlhFUmwyaU12a1NMYVV4XzJoOE9YX2xWakZMMDFrVVBxTmpFVmxDMS01NW12eDBwTWprcnFmaVlOa24tUTJBTGRhb0E2enRuVWlqVXJEWG9UVlVjSWZkUXhPRmR2eHlLdzQwck9qbGRUalVhOXJmdGhRM04xRDA0S1E?oc=5"
-            },
             {
               "company": "Norm AI",
               "amt": "$120M",
@@ -1203,7 +1181,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "energy-impact-partners": {
       "name": "Energy Impact Partners",
@@ -1236,7 +1214,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "new-enterprise-associates": {
       "name": "New Enterprise Associates",
@@ -1339,7 +1317,7 @@
           "linkedin": "https://www.linkedin.com/in/annbordetsky"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "spark-capital": {
       "name": "Spark Capital",
@@ -1492,7 +1470,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "true-ventures": {
       "name": "True Ventures",
@@ -1567,12 +1545,12 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "thrive-capital": {
       "name": "Thrive Capital",
       "overview": "Thrive Capital is a New York venture firm managing $50.5B. Its stated focus: Founded in 2009, Thrive Capital is a venture capital firm headquartered in New York. The f.",
-      "six_months": "Over the last six months we tracked 11 investments and 11 posts/theses from Thrive Capital, investing at a steady pace.",
+      "six_months": "Over the last six months we tracked 11 investments and 10 posts/theses from Thrive Capital, investing at a steady pace.",
       "thesis": "The money is concentrated in Energy & climate (5 deals), followed by Enterprise software (4 deals), Healthcare & bio (1 deal). That points to a thesis centered on the energy transition — power, storage and decarbonization. There's a genuine second leg in Enterprise software (broad enterprise software and applied AI), so this isn't a one-note fund.",
       "how": "By stage, recent checks skew Series C — concentrating at the growth inflection, after product-market fit.",
       "notable": "Standout recent bets include US Energy Company ($465M), Helion ($465M), Fusion Developer Helion ($465M), Cadence ($100M). Their largest tracked check went to US Energy Company ($465M), a read on where their conviction sits right now.",
@@ -1690,7 +1668,7 @@
           "linkedin": "https://www.linkedin.com/in/milesgrimshaw"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "redpoint": {
       "name": "Redpoint",
@@ -1778,7 +1756,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "nfx": {
       "name": "NFX",
@@ -1845,7 +1823,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "craft-ventures": {
       "name": "Craft Ventures",
@@ -1907,7 +1885,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "crv": {
       "name": "CRV",
@@ -1976,7 +1954,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "collaborative-fund": {
       "name": "Collaborative Fund",
@@ -2025,23 +2003,23 @@
           "linkedin": "https://www.linkedin.com/in/morganhousel"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "vivo-capital": {
       "name": "Vivo Capital",
       "overview": "Vivo Capital is a Palo Alto venture firm managing $6.1B. Its stated focus: Founded in 1996, Vivo Capital is a venture capital firm based in Palo Alto, California. Th.",
-      "six_months": "Over the last six months we tracked 3 investments and 0 posts/theses from Vivo Capital, investing at selectively.",
-      "thesis": "The money is concentrated in Enterprise software (2 deals), followed by Healthcare & bio (1 deal). That points to a thesis centered on broad enterprise software and applied AI.",
-      "how": "By stage, recent checks skew Growth — concentrating at the growth inflection, after product-market fit.",
+      "six_months": "Over the last six months we tracked 2 investments and 0 posts/theses from Vivo Capital, investing at selectively.",
+      "thesis": "The money is concentrated in Healthcare & bio (1 deal), followed by Enterprise software (1 deal). That points to a thesis centered on AI and software reengineering clinical, care-delivery and life-science workflows.",
+      "how": "",
       "notable": "Standout recent bets include SonoThera ($125M). Their largest tracked check went to SonoThera ($125M), a read on where their conviction sits right now.",
-      "watch": "For Smith Point, the overlap is clearest in Enterprise software, Healthcare & bio. Worth watching: continued concentration in Enterprise software suggests more of the same ahead, while rising Healthcare & bio activity is the emerging tell.",
+      "watch": "For Smith Point, the overlap is clearest in Healthcare & bio, Enterprise software. Worth watching: continued concentration in Healthcare & bio suggests more of the same ahead, while rising Enterprise software activity is the emerging tell.",
       "sectors": [
         {
-          "name": "Enterprise software",
-          "n": 2
+          "name": "Healthcare & bio",
+          "n": 1
         },
         {
-          "name": "Healthcare & bio",
+          "name": "Enterprise software",
           "n": 1
         }
       ],
@@ -2055,11 +2033,6 @@
       ],
       "sectors_detail": [
         {
-          "name": "Enterprise software",
-          "n": 2,
-          "companies": []
-        },
-        {
           "name": "Healthcare & bio",
           "n": 1,
           "companies": [
@@ -2069,6 +2042,11 @@
               "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVh4bGVxN3k2T19vWWVXeDRWcGtWaXJtRERqTTlBbE1TMzlBV3Bma3Q1OFJXUXROdS1fZmpKOGV5S1VVYWlmVGloYWt3YXZZbHA0NEIyR1BLTkNsaEVjRWRIVUt6WmpGSlNFR2w2c2F3VEF1aHVrVHl1TlZUcER4UWxoNzIxOE1iTWxmeW03QVVlbm1zM2JYUE95LU84NkUwZW5OcENVeHQxVnVtZEVoejJPTXlVSDc2cEdOeA?oc=5"
             }
           ]
+        },
+        {
+          "name": "Enterprise software",
+          "n": 1,
+          "companies": []
         }
       ],
       "partners": [
@@ -2094,7 +2072,7 @@
           "linkedin": "https://www.linkedin.com/in/gaurav-aggarwal-3416b682/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "eclipse-capital": {
       "name": "Eclipse Capital",
@@ -2163,7 +2141,7 @@
           "linkedin": "https://www.linkedin.com/in/aidan-madigan-curtis"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "right-side-capital-management": {
       "name": "Right Side Capital Management",
@@ -2192,7 +2170,7 @@
           "linkedin": "https://www.linkedin.com/in/jeff-pomeranz8/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "union-square-ventures": {
       "name": "Union Square Ventures",
@@ -2374,7 +2352,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "mayfield-fund": {
       "name": "Mayfield Fund",
@@ -2410,7 +2388,7 @@
           "linkedin": "https://www.linkedin.com/in/vijayreddy/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "inovia-capital": {
       "name": "Inovia Capital",
@@ -2484,7 +2462,7 @@
           "linkedin": "https://uk.linkedin.com/in/patrick-pichette-22067a26b"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "b-capital-group": {
       "name": "B Capital Group",
@@ -2553,7 +2531,7 @@
           "linkedin": "https://www.linkedin.com/in/rashmigopinath"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "i2bf-global-ventures": {
       "name": "I2BF Global Ventures",
@@ -2599,7 +2577,7 @@
           "linkedin": "https://www.linkedin.com/in/ilya-golubovich-7967353/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "xyz-venture-capital": {
       "name": "XYZ Venture Capital",
@@ -2668,7 +2646,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "goodwater-capital": {
       "name": "Goodwater Capital",
@@ -2721,7 +2699,7 @@
           "linkedin": "https://www.linkedin.com/in/erickim37"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "dcvc": {
       "name": "DCVC",
@@ -2750,7 +2728,7 @@
           "linkedin": "https://www.linkedin.com/in/zackbogue"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "eniac-ventures": {
       "name": "Eniac Ventures",
@@ -2786,7 +2764,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "benchmark-capital-holdings": {
       "name": "Benchmark Capital Holdings",
@@ -2808,7 +2786,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "ivp": {
       "name": "IVP",
@@ -2844,7 +2822,7 @@
           "linkedin": "https://www.linkedin.com/in/someshdash"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "iconiq-growth": {
       "name": "ICONIQ Growth",
@@ -2880,7 +2858,7 @@
           "linkedin": "https://www.linkedin.com/in/dougpepper"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "palm-drive-capital": {
       "name": "Palm Drive Capital",
@@ -2909,20 +2887,20 @@
           "linkedin": "https://www.linkedin.com/in/leehendrick/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "radical-ventures": {
       "name": "Radical Ventures",
       "overview": "Radical Ventures is a Toronto venture firm managing $357M. Its stated focus: Founded in 2017, Radical Ventures is a venture capital firm based in Toronto, Canada. The.",
-      "six_months": "Over the last six months we tracked 8 investments and 3 posts/theses from Radical Ventures, investing at selectively.",
-      "thesis": "The money is concentrated in Enterprise software (5 deals), followed by AI agents & apps (2 deals), Crypto & web3 (1 deal). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in AI agents & apps (autonomous agents and applied-AI products that do real work), so this isn't a one-note fund.",
+      "six_months": "Over the last six months we tracked 7 investments and 3 posts/theses from Radical Ventures, investing at selectively.",
+      "thesis": "The money is concentrated in Enterprise software (4 deals), followed by AI agents & apps (2 deals), Crypto & web3 (1 deal). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in AI agents & apps (autonomous agents and applied-AI products that do real work), so this isn't a one-note fund.",
       "how": "By stage, recent checks skew Series A — backing companies right as they scale.",
-      "notable": "Standout recent bets include Generalist AI ($400M), Prime Intellect ($130M), TwelveLabs ($100M), Trajectory ($15M). Their largest tracked check went to Generalist AI ($400M), a read on where their conviction sits right now.",
+      "notable": "Standout recent bets include Generalist AI ($400M), Prime Intellect ($130M), TwelveLabs ($100M). Their largest tracked check went to Generalist AI ($400M), a read on where their conviction sits right now.",
       "watch": "For Smith Point, the overlap is clearest in Enterprise software, AI agents & apps. Worth watching: continued concentration in Enterprise software suggests more of the same ahead, while rising AI agents & apps activity is the emerging tell.",
       "sectors": [
         {
           "name": "Enterprise software",
-          "n": 5
+          "n": 4
         },
         {
           "name": "AI agents & apps",
@@ -2951,18 +2929,12 @@
           "amt": "$100M",
           "date": "2026-07-01",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMEM1TmdMSUpZVVBCUjNZeTVIbTVoYjFtd252eEZBb0libkM5YWtJNHJtQTlTckJPTHRFdTUyLUh6aVJkU3Rma0tKODQ3Qy1qZE9FX2J0RE00OTYyTFBDYUtIdGFmLTVTRXJXTURuazZtTGdoLTg0NFd1ekladTQzcEpVMWJhTDFIWDZaUzBoOXRXRmFYY0JEaUd6cFZabVBLbVB0WHU3Y0RWTW1LUWFaVTFNMHF2aXR0T2xwSWJ5ZkRwNzRrYVZDcVNPUkpWY1dZOGc5OUhEeFJCLWdKdWRfT3lScE42Rktwdnc?oc=5"
-        },
-        {
-          "company": "Trajectory",
-          "amt": "$15M",
-          "date": "2026-05-31",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3NuRU4yRkt5aEpFRkNkcFVhMmc5cGg0ZkdFWUtpYnljOHo4U2h6U0R0Wl9pN3VHbklja09EQzhIYmNvNkFtbzFQWkRDWlNROUpSWHN1TjV3TmlhZ3lnd1VlVTZYWXM3V3V0STFGaFhHWUtVQmx6RlQ2VjJfelJjcmpPSEtWMDNBdU1qT2RSdldIakZZQUHSAZsBQVVfeXFMT1hQNk03NUl6WHFWUzd1R196c0lnZkp0SGNsbGZwOTRfV1k3WjN1Z1M1S01xVUdzUjJvNkNHVlN3T3lBWGR6VUVacWgwVHIza1QzVVZtcGVEQ2cwazJNZHF6a0VfQjFpMEJYdzBFZFhtMl9mS3FaUHZnYzR3czdTVnF3eF9iWXp0WFdyQnBSc09KZUZEQmpKcDZiaEk?oc=5"
         }
       ],
       "sectors_detail": [
         {
           "name": "Enterprise software",
-          "n": 5,
+          "n": 4,
           "companies": [
             {
               "company": "Generalist AI",
@@ -2973,11 +2945,6 @@
               "company": "TwelveLabs",
               "amt": "$100M",
               "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMEM1TmdMSUpZVVBCUjNZeTVIbTVoYjFtd252eEZBb0libkM5YWtJNHJtQTlTckJPTHRFdTUyLUh6aVJkU3Rma0tKODQ3Qy1qZE9FX2J0RE00OTYyTFBDYUtIdGFmLTVTRXJXTURuazZtTGdoLTg0NFd1ekladTQzcEpVMWJhTDFIWDZaUzBoOXRXRmFYY0JEaUd6cFZabVBLbVB0WHU3Y0RWTW1LUWFaVTFNMHF2aXR0T2xwSWJ5ZkRwNzRrYVZDcVNPUkpWY1dZOGc5OUhEeFJCLWdKdWRfT3lScE42Rktwdnc?oc=5"
-            },
-            {
-              "company": "Trajectory",
-              "amt": "$15M",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3NuRU4yRkt5aEpFRkNkcFVhMmc5cGg0ZkdFWUtpYnljOHo4U2h6U0R0Wl9pN3VHbklja09EQzhIYmNvNkFtbzFQWkRDWlNROUpSWHN1TjV3TmlhZ3lnd1VlVTZYWXM3V3V0STFGaFhHWUtVQmx6RlQ2VjJfelJjcmpPSEtWMDNBdU1qT2RSdldIakZZQUHSAZsBQVVfeXFMT1hQNk03NUl6WHFWUzd1R196c0lnZkp0SGNsbGZwOTRfV1k3WjN1Z1M1S01xVUdzUjJvNkNHVlN3T3lBWGR6VUVacWgwVHIza1QzVVZtcGVEQ2cwazJNZHF6a0VfQjFpMEJYdzBFZFhtMl9mS3FaUHZnYzR3czdTVnF3eF9iWXp0WFdyQnBSc09KZUZEQmpKcDZiaEk?oc=5"
             }
           ]
         },
@@ -3021,7 +2988,7 @@
           "linkedin": "https://www.linkedin.com/in/tomipoutanen/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "tcg-crossover-management": {
       "name": "TCG Crossover Management",
@@ -3050,7 +3017,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "canaan-partners": {
       "name": "Canaan Partners",
@@ -3110,7 +3077,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "altos-ventures": {
       "name": "Altos Ventures",
@@ -3170,7 +3137,7 @@
           "linkedin": "https://www.linkedin.com/in/anthonyplee"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "greycroft": {
       "name": "Greycroft",
@@ -3192,7 +3159,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "madrona-venture-group": {
       "name": "Madrona Venture Group",
@@ -3228,7 +3195,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "firstmark-capital": {
       "name": "FirstMark Capital",
@@ -3288,7 +3255,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "emergence-equity-management": {
       "name": "Emergence Equity Management",
@@ -3324,7 +3291,7 @@
           "linkedin": "https://www.linkedin.com/in/jakesaper"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "reach-capital": {
       "name": "Reach Capital",
@@ -3353,7 +3320,7 @@
           "linkedin": "https://www.linkedin.com/in/shauntelpoulson/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "oak-hc-ft": {
       "name": "Oak HC/FT",
@@ -3426,7 +3393,7 @@
           "linkedin": "https://www.linkedin.com/in/awadams/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "norte-ventures": {
       "name": "Norte Ventures",
@@ -3455,7 +3422,7 @@
           "linkedin": "https://www.linkedin.com/in/benarros/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "uncork": {
       "name": "Uncork",
@@ -3491,12 +3458,12 @@
           "linkedin": "https://www.linkedin.com/in/susanwliu/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "arch-venture-partners": {
       "name": "ARCH Venture Partners",
       "overview": "ARCH Venture Partners is a Chicago venture firm managing $9.0B. Its stated focus: Founded in 1986, ARCH Venture Partners is a venture capital firm based in Chicago, Illinoi.",
-      "six_months": "Over the last six months we tracked 12 investments and 6 posts/theses from ARCH Venture Partners, investing at a steady pace.",
+      "six_months": "Over the last six months we tracked 12 investments and 5 posts/theses from ARCH Venture Partners, investing at a steady pace.",
       "thesis": "The money is concentrated in Enterprise software (8 deals), followed by AI infra & compute (2 deals), AI agents & apps (1 deal). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in AI infra & compute (the compute, models and tooling layer beneath the AI stack), so this isn't a one-note fund.",
       "how": "By stage, recent checks skew Seed — leaning early and taking first-check risk.",
       "notable": "Standout recent bets include Oratomic ($300M), Trase ($107M), Prometheus, Bezos' AI startup Prometheus. Their largest tracked check went to Oratomic ($300M), a read on where their conviction sits right now.",
@@ -3613,7 +3580,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "initialized-capital": {
       "name": "Initialized Capital",
@@ -3642,7 +3609,7 @@
           "linkedin": "https://www.linkedin.com/in/aldadennis"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "mvp-ventures": {
       "name": "MVP Ventures",
@@ -3713,7 +3680,7 @@
           "linkedin": "https://www.linkedin.com/in/westonmoyer/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "rre-ventures": {
       "name": "RRE Ventures",
@@ -3749,7 +3716,7 @@
           "linkedin": "https://www.linkedin.com/in/rajurishi"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "forerunner-ventures": {
       "name": "Forerunner Ventures",
@@ -3802,7 +3769,7 @@
           "linkedin": "https://www.linkedin.com/in/euriekim"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "2048-ventures": {
       "name": "2048 Ventures",
@@ -3824,7 +3791,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "dcm-ventures": {
       "name": "DCM Ventures",
@@ -3877,7 +3844,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "matrix": {
       "name": "Matrix",
@@ -3932,7 +3899,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "upfront-ventures": {
       "name": "Upfront Ventures",
@@ -3968,7 +3935,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "primary-venture-partners": {
       "name": "Primary Venture Partners",
@@ -4028,7 +3995,7 @@
           "linkedin": "https://www.linkedin.com/in/jasonshuman"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "aix-ventures": {
       "name": "AIX Ventures",
@@ -4071,7 +4038,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "north-island-ventures": {
       "name": "North Island Ventures",
@@ -4188,7 +4155,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "shield-capital": {
       "name": "Shield Capital",
@@ -4217,7 +4184,7 @@
           "linkedin": "https://www.linkedin.com/in/philip-m-bilden-38918320a/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "m13": {
       "name": "M13",
@@ -4253,7 +4220,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "mercury-fund": {
       "name": "Mercury Fund",
@@ -4289,7 +4256,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "town-hall-ventures": {
       "name": "Town Hall Ventures",
@@ -4311,7 +4278,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "imaginary-ventures": {
       "name": "Imaginary Ventures",
@@ -4340,7 +4307,7 @@
           "linkedin": "https://www.linkedin.com/in/nickbrownimaginary/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "pelion-venture-partners": {
       "name": "Pelion Venture Partners",
@@ -4393,7 +4360,7 @@
           "linkedin": "https://www.linkedin.com/in/jeffkearl/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "deviation-capital": {
       "name": "Deviation Capital",
@@ -4429,7 +4396,7 @@
           "linkedin": "https://www.linkedin.com/in/dusan-perovic-7a012a4/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "redmile-group": {
       "name": "Redmile Group",
@@ -4458,7 +4425,7 @@
           "linkedin": "https://www.linkedin.com/in/robfaulkner/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "moderne-ventures": {
       "name": "Moderne Ventures",
@@ -4487,7 +4454,7 @@
           "linkedin": "https://www.linkedin.com/in/liza-benson-a8091828/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "hatteras-venture-partners": {
       "name": "Hatteras Venture Partners",
@@ -4540,7 +4507,7 @@
           "linkedin": "https://www.linkedin.com/in/christy-l-shaffer-5649395/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "seven-seven-six": {
       "name": "Seven Seven Six",
@@ -4597,7 +4564,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "greatpoint-ventures": {
       "name": "GreatPoint Ventures",
@@ -4661,7 +4628,7 @@
           "linkedin": "https://www.linkedin.com/in/dpatil/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "scout-ventures": {
       "name": "Scout Ventures",
@@ -4683,7 +4650,7 @@
           "linkedin": "https://www.linkedin.com/in/bradharrison"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "newview-capital": {
       "name": "NewView Capital",
@@ -4705,7 +4672,7 @@
           "linkedin": "https://www.linkedin.com/in/raviswanathan"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "cervin-ventures": {
       "name": "Cervin Ventures",
@@ -4789,7 +4756,7 @@
           "linkedin": "https://www.linkedin.com/in/neerajgupta123/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "fintop-us": {
       "name": "FINTOP (US)",
@@ -4818,7 +4785,7 @@
           "linkedin": "https://www.linkedin.com/in/philpottjohn/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "riot-ventures": {
       "name": "Riot Ventures",
@@ -4913,7 +4880,7 @@
           "linkedin": "https://www.linkedin.com/in/will-coffield-130b1426/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "armory-square-ventures": {
       "name": "Armory Square Ventures",
@@ -4935,7 +4902,7 @@
           "linkedin": "https://www.linkedin.com/in/somak-chattopadhyay-7662a"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "crosslink-capital": {
       "name": "Crosslink Capital",
@@ -4964,7 +4931,7 @@
           "linkedin": "https://www.linkedin.com/in/bigge"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "notable-capital": {
       "name": "Notable Capital",
@@ -4986,7 +4953,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "foundry-group": {
       "name": "Foundry Group",
@@ -5022,7 +4989,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "meritech-capital-partners": {
       "name": "Meritech Capital Partners",
@@ -5051,7 +5018,7 @@
           "linkedin": "https://www.linkedin.com/in/paulmadera/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "epic-ventures": {
       "name": "EPIC Ventures",
@@ -5080,7 +5047,7 @@
           "linkedin": "https://www.linkedin.com/in/jackboren"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "collab-currency": {
       "name": "Collab+Currency",
@@ -5109,7 +5076,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "actions-capital": {
       "name": "Actions Capital",
@@ -5131,7 +5098,7 @@
           "linkedin": "https://www.linkedin.com/in/ryan-bloomer-b3925a4"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "dfj-growth": {
       "name": "DFJ Growth",
@@ -5171,7 +5138,7 @@
           "linkedin": "https://www.linkedin.com/in/barry-schuler-9440225/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "sant-ventures": {
       "name": "Santé Ventures",
@@ -5200,7 +5167,7 @@
           "linkedin": "https://www.linkedin.com/in/joe-cunningham-4168527/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "vmg-partners": {
       "name": "VMG Partners",
@@ -5274,7 +5241,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "acadian-ventures": {
       "name": "Acadian Ventures",
@@ -5307,7 +5274,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "kingfisher-investment-advisors": {
       "name": "Kingfisher Investment Advisors",
@@ -5329,7 +5296,7 @@
           "linkedin": "https://www.linkedin.com/in/yarivrobinson/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "western-technology-investment": {
       "name": "Western Technology Investment",
@@ -5409,7 +5376,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "u-s-venture-partners": {
       "name": "U.S. Venture Partners",
@@ -5462,7 +5429,7 @@
           "linkedin": "https://www.linkedin.com/in/jacques-benkoski-ab9133/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "atlas-venture": {
       "name": "Atlas Venture",
@@ -5484,7 +5451,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "scale-venture-partners": {
       "name": "Scale Venture Partners",
@@ -5537,7 +5504,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "columbia-capital": {
       "name": "Columbia Capital",
@@ -5570,7 +5537,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "kickstart-us": {
       "name": "Kickstart (US)",
@@ -5599,7 +5566,7 @@
           "linkedin": "https://www.linkedin.com/in/katkennedyvc/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "storm-ventures": {
       "name": "Storm Ventures",
@@ -5653,7 +5620,7 @@
           "linkedin": "https://www.linkedin.com/in/minjoo-kim-777494107/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "run-ventures": {
       "name": "Run Ventures",
@@ -5696,7 +5663,7 @@
           "linkedin": "https://www.linkedin.com/in/porntepp-u-b58551b/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "resolute-ventures": {
       "name": "Resolute Ventures",
@@ -5739,7 +5706,7 @@
           "linkedin": "https://www.linkedin.com/in/monicasblack/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "bullpen-capital": {
       "name": "Bullpen Capital",
@@ -5826,7 +5793,7 @@
           "linkedin": "https://www.linkedin.com/in/alexandra-fowler-loomes-2975a9101/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "drive-capital": {
       "name": "Drive Capital",
@@ -5880,7 +5847,7 @@
           "linkedin": "https://www.linkedin.com/in/solaro/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "blackhorn-ventures": {
       "name": "Blackhorn Ventures",
@@ -5923,7 +5890,7 @@
           "linkedin": "https://www.linkedin.com/in/stephancizmar/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "griffin-gaming-partners": {
       "name": "Griffin Gaming Partners",
@@ -5977,7 +5944,7 @@
           "linkedin": "https://www.linkedin.com/in/pierreplanche/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "restive-ventures": {
       "name": "Restive Ventures",
@@ -6013,7 +5980,7 @@
           "linkedin": "https://www.linkedin.com/in/cameronpeake/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "airbus-ventures": {
       "name": "Airbus Ventures",
@@ -6056,7 +6023,7 @@
           "linkedin": "https://www.linkedin.com/in/lewispinault/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "align-ventures": {
       "name": "Align Ventures",
@@ -6123,7 +6090,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "canonical-crypto": {
       "name": "Canonical Crypto",
@@ -6152,7 +6119,7 @@
           "linkedin": "https://www.linkedin.com/in/anthonyavedissian/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "panacea-capital-california": {
       "name": "Panacea Capital (California)",
@@ -6181,7 +6148,7 @@
           "linkedin": "https://www.linkedin.com/in/andrewaherrera/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "seax-ventures": {
       "name": "SeaX Ventures",
@@ -6248,7 +6215,7 @@
           "linkedin": "http://linkedin.com/in/staceychang"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "renegade-partners": {
       "name": "Renegade Partners",
@@ -6277,7 +6244,7 @@
           "linkedin": "https://www.linkedin.com/in/roseannewincek/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "caduceus-capital-partners": {
       "name": "Caduceus Capital Partners",
@@ -6353,7 +6320,7 @@
           "linkedin": "https://www.linkedin.com/in/russrudish/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "foundation-capital": {
       "name": "Foundation Capital",
@@ -6399,7 +6366,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "acme-capital": {
       "name": "ACME Capital",
@@ -6442,7 +6409,7 @@
           "linkedin": "https://www.linkedin.com/in/alexfayette/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "sofinnova-investments": {
       "name": "Sofinnova Investments",
@@ -6496,7 +6463,7 @@
           "linkedin": "https://www.linkedin.com/in/jonathanaleff/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "ludlow-ventures": {
       "name": "Ludlow Ventures",
@@ -6532,7 +6499,7 @@
           "linkedin": "https://www.linkedin.com/in/lindsay-daugherty-45a921158"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "paladin-capital-group": {
       "name": "Paladin Capital Group",
@@ -6599,12 +6566,12 @@
           "linkedin": "https://www.linkedin.com/in/kembawalden"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "company-ventures": {
       "name": "Company Ventures",
       "overview": "Company Ventures is a New York venture firm managing $133M. Its stated focus: Founded in 2016, Company Ventures is a venture capital investment firm headquartered in Ne.",
-      "six_months": "Over the last six months we tracked 1 investment and 2 posts/theses from Company Ventures, investing at selectively.",
+      "six_months": "Over the last six months we tracked 1 investment and 1 post/theses from Company Ventures, investing at selectively.",
       "thesis": "The money is concentrated in Enterprise software (1 deal). That points to a thesis centered on broad enterprise software and applied AI.",
       "how": "",
       "notable": "",
@@ -6653,7 +6620,7 @@
           "linkedin": "https://www.linkedin.com/in/hunterhillenmeyer/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "glynn-capital": {
       "name": "Glynn Capital",
@@ -6707,7 +6674,7 @@
           "linkedin": "https://www.linkedin.com/pub/scott-jordon/0/527/361"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "ttv-capital": {
       "name": "TTV Capital",
@@ -6774,7 +6741,7 @@
           "linkedin": "https://www.linkedin.com/in/neilkapur/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "ia-ventures": {
       "name": "IA Ventures",
@@ -6841,7 +6808,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "sazze-partners": {
       "name": "Sazze Partners",
@@ -6884,7 +6851,7 @@
           "linkedin": "https://www.linkedin.com/in/douglasguen/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "longitude-capital": {
       "name": "Longitude Capital",
@@ -6927,7 +6894,7 @@
           "linkedin": "https://www.linkedin.com/in/marc-galletti-1315b45/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "boulder-ventures": {
       "name": "Boulder Ventures",
@@ -6970,7 +6937,7 @@
           "linkedin": "https://www.linkedin.com/in/jonathan-perl-1837916"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "tribeca-venture-partners": {
       "name": "Tribeca Venture Partners",
@@ -7057,7 +7024,7 @@
           "linkedin": "https://www.linkedin.com/in/brian-wei-b363b982/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "arboretum-ventures": {
       "name": "Arboretum Ventures",
@@ -7100,7 +7067,7 @@
           "linkedin": "https://www.linkedin.com/in/tim-petersen-12594814/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "liveoak-ventures": {
       "name": "LiveOak Ventures",
@@ -7178,7 +7145,7 @@
           "linkedin": "https://www.linkedin.com/in/mmarcantonio9/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "playground-global": {
       "name": "Playground Global",
@@ -7241,7 +7208,7 @@
           "linkedin": "https://www.linkedin.com/in/patgelsinger/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "decheng-capital": {
       "name": "Decheng Capital",
@@ -7284,7 +7251,7 @@
           "linkedin": "https://www.linkedin.com/in/dayton-misfeldt-0905a847/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "moneta-ventures": {
       "name": "Moneta Ventures",
@@ -7327,7 +7294,7 @@
           "linkedin": "https://www.linkedin.com/in/jeff-olyniec/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "cottonwood-technology-fund": {
       "name": "Cottonwood Technology Fund",
@@ -7356,7 +7323,7 @@
           "linkedin": "https://www.linkedin.com/in/alainleloux"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "hi2-global": {
       "name": "Hi2 Global",
@@ -7423,7 +7390,7 @@
           "linkedin": "https://www.linkedin.com/in/jwang6/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "kittyhawk": {
       "name": "KittyHawk",
@@ -7459,7 +7426,7 @@
           "linkedin": "https://www.linkedin.com/in/alexandrabpeterson/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "underdog-labs": {
       "name": "Underdog Labs",
@@ -7526,7 +7493,7 @@
           "linkedin": "https://www.linkedin.com/in/matthewjlarson/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "las-olas-venture-capital": {
       "name": "Las Olas Venture Capital",
@@ -7569,7 +7536,7 @@
           "linkedin": "https://www.linkedin.com/in/slefkowitz1/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "dcvc-bio": {
       "name": "DCVC Bio",
@@ -7645,7 +7612,7 @@
           "linkedin": "https://www.linkedin.com/in/zackbogue"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "tamarack-global": {
       "name": "Tamarack Global",
@@ -7688,7 +7655,7 @@
           "linkedin": "https://www.linkedin.com/in/rob-eloff-54991b72/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "femhealth-ventures": {
       "name": "FemHealth Ventures",
@@ -7731,7 +7698,7 @@
           "linkedin": "https://www.linkedin.com/in/susanne-seripiero-81a03b70/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "mangusta-capital": {
       "name": "Mangusta Capital",
@@ -7798,7 +7765,7 @@
           "linkedin": "https://www.linkedin.com/in/natoli-farber-b913908a/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "vectors-capital": {
       "name": "Vectors Capital",
@@ -7841,7 +7808,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "polaris-partners": {
       "name": "Polaris Partners",
@@ -7908,7 +7875,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "maveron": {
       "name": "Maveron",
@@ -7962,7 +7929,7 @@
           "linkedin": "https://www.linkedin.com/in/simran-suri-540745147/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "flagship-pioneering": {
       "name": "Flagship Pioneering",
@@ -8005,7 +7972,7 @@
           "linkedin": "https://www.linkedin.com/in/michelle-werner-7b30511/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "ulu-ventures": {
       "name": "Ulu Ventures",
@@ -8048,7 +8015,7 @@
           "linkedin": "https://www.linkedin.com/in/mariasalamanca1/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "5am-ventures": {
       "name": "5AM Ventures",
@@ -8091,7 +8058,7 @@
           "linkedin": "https://www.linkedin.com/in/scott-rocklage-66aa7a12a/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "rally-ventures": {
       "name": "Rally Ventures",
@@ -8163,7 +8130,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "social-leverage": {
       "name": "Social Leverage",
@@ -8218,7 +8185,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "blockchain-capital": {
       "name": "Blockchain Capital",
@@ -8285,7 +8252,7 @@
           "linkedin": "https://www.linkedin.com/in/spencer-bogart-cfa-bba645a/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "founders-co-op": {
       "name": "Founders' Co-op",
@@ -8307,7 +8274,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "origin-ventures-group": {
       "name": "Origin Ventures Group",
@@ -8350,7 +8317,7 @@
           "linkedin": "https://www.linkedin.com/in/steve-miller-220ab62/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "bee-partners": {
       "name": "Bee Partners",
@@ -8393,7 +8360,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "outlander-vc": {
       "name": "Outlander VC",
@@ -8436,7 +8403,7 @@
           "linkedin": "https://www.linkedin.com/in/ajsmithinvests"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "motivate-venture-capital": {
       "name": "Motivate Venture Capital",
@@ -8479,7 +8446,7 @@
           "linkedin": "https://www.linkedin.com/in/jackson-bubala/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "taihill-venture": {
       "name": "Taihill Venture",
@@ -8515,7 +8482,7 @@
           "linkedin": "https://www.linkedin.com/in/jingjingchai/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "emergent-ventures": {
       "name": "Emergent Ventures",
@@ -8558,7 +8525,7 @@
           "linkedin": "https://www.linkedin.com/in/isinghal/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "cortado-ventures": {
       "name": "Cortado Ventures",
@@ -8601,7 +8568,7 @@
           "linkedin": "https://www.linkedin.com/in/susanmoring/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "tusk-venture-partners": {
       "name": "Tusk Venture Partners",
@@ -8623,7 +8590,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "techoperators": {
       "name": "TechOperators",
@@ -8666,7 +8633,7 @@
           "linkedin": "https://www.linkedin.com/in/gmcgonnigle/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "marcypen-capital-partners": {
       "name": "MarcyPen Capital Partners",
@@ -8702,7 +8669,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "equal-ventures-management": {
       "name": "Equal Ventures Management",
@@ -8745,7 +8712,7 @@
           "linkedin": "https://www.linkedin.com/in/adam-chadroff/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "data-tech-fund": {
       "name": "Data Tech Fund",
@@ -8788,7 +8755,7 @@
           "linkedin": "https://www.linkedin.com/in/quandtandreas/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "goalvest-advisory": {
       "name": "GoalVest Advisory",
@@ -8831,7 +8798,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "energy-transition-ventures": {
       "name": "Energy Transition Ventures",
@@ -8853,7 +8820,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "a16z": {
       "name": "a16z",
@@ -9059,7 +9026,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "benchmark": {
       "name": "Benchmark",
@@ -9200,7 +9167,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "greylock": {
       "name": "Greylock",
@@ -9278,7 +9245,7 @@
           "linkedin": "https://www.linkedin.com/in/jerrychenprofile"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "bessemer": {
       "name": "Bessemer",
@@ -9410,7 +9377,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "battery": {
       "name": "Battery",
@@ -9512,12 +9479,12 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "index": {
       "name": "Index",
       "overview": "Index is a venture firm. Its stated focus: Seed → growth.",
-      "six_months": "Over the last six months we tracked 7 investments and 61 posts/theses from Index, investing at selectively.",
+      "six_months": "Over the last six months we tracked 7 investments and 60 posts/theses from Index, investing at selectively.",
       "thesis": "The money is concentrated in Enterprise software (5 deals), followed by Energy & climate (1 deal), Robotics & industrial (1 deal). That points to a thesis centered on broad enterprise software and applied AI.",
       "how": "",
       "notable": "",
@@ -9584,7 +9551,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "insight": {
       "name": "Insight Partners",
@@ -9665,7 +9632,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "boldstart": {
       "name": "Boldstart",
@@ -9734,7 +9701,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "amplify": {
       "name": "Amplify",
@@ -9822,7 +9789,7 @@
           "linkedin": "https://www.linkedin.com/in/lennypruss"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "wing": {
       "name": "Wing",
@@ -9882,7 +9849,7 @@
           "linkedin": "https://www.linkedin.com/in/jacobflomenberg"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "basis-set": {
       "name": "Basis Set",
@@ -9963,7 +9930,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "conviction": {
       "name": "Conviction",
@@ -10034,7 +10001,7 @@
           "linkedin": "https://www.linkedin.com/in/vernal"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "felicis": {
       "name": "Felicis",
@@ -10070,20 +10037,20 @@
           "linkedin": "https://www.linkedin.com/in/vivianafaga/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "founders-fund": {
       "name": "Founders Fund",
       "overview": "Founders Fund is a venture firm. Its stated focus: Seed → growth; deep tech, defense, AI.",
-      "six_months": "Over the last six months we tracked 13 investments and 25 posts/theses from Founders Fund, investing at a steady pace.",
-      "thesis": "The money is concentrated in Enterprise software (8 deals), followed by Defense, aero & space (4 deals), Healthcare & bio (1 deal). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in Defense, aero & space (national-security, aerospace and space technology), so this isn't a one-note fund.",
+      "six_months": "Over the last six months we tracked 12 investments and 25 posts/theses from Founders Fund, investing at a steady pace.",
+      "thesis": "The money is concentrated in Enterprise software (7 deals), followed by Defense, aero & space (4 deals), Healthcare & bio (1 deal). That points to a thesis centered on broad enterprise software and applied AI. There's a genuine second leg in Defense, aero & space (national-security, aerospace and space technology), so this isn't a one-note fund.",
       "how": "By stage, recent checks skew Series A — backing companies right as they scale.",
-      "notable": "Standout recent bets include Startup Impulse Space ($500M), NewLimit ($435M), Transition Ventures ($150M), Poetic ($50M), STARK. Their largest tracked check went to Startup Impulse Space ($500M), a read on where their conviction sits right now.",
+      "notable": "Standout recent bets include Startup Impulse Space ($500M), NewLimit ($435M), Poetic ($50M), STARK. Their largest tracked check went to Startup Impulse Space ($500M), a read on where their conviction sits right now.",
       "watch": "For Smith Point, the overlap is clearest in Enterprise software, Defense, aero & space, Healthcare & bio and they're a fund we can often reach founders through. Worth watching: continued concentration in Enterprise software suggests more of the same ahead, while rising Defense, aero & space activity is the emerging tell.",
       "sectors": [
         {
           "name": "Enterprise software",
-          "n": 8
+          "n": 7
         },
         {
           "name": "Defense, aero & space",
@@ -10108,12 +10075,6 @@
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOC1qTXA4ZGpQRnVJbmFzc0ZTQmVoMW1tSDJJZEhZM2pjN1JUdjFpVjlVdU43dXphOGZTcTZIbjZZVmRNZDhRU01jVDdZYV9teVdyNnFvaVlEUVdsNXNwSy1qMHB6MkQxZDlfSXRBQVdobTRjTGRHbWtGWUJqWVE4dkhzQ1J2ZC1QNVFvV0x6bktPaUdVc1VacXFHNlJ6V2c1SDhrYmZia0pIZWZzUUdN?oc=5"
         },
         {
-          "company": "Transition Ventures",
-          "amt": "$150M",
-          "date": "2026-05-31",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjR0anhzaVBTTFhMZ1I5Z25saDdia3BTQTItYzhVR05wRmR3bG9Yc2J1ZTZVX0NhZmZaR0xoODhUNXdTWlJqY1lhQ3Ezb0FGM2FSLXE4UEVXWkNYVmtIeWVnamp1WGV6UTk1REJ6ajVhZEpUZEF5c29TeHlxcFpvYmtkY1RmczgweFpIVXI1ZUM1ejVIaHdNeU9ZS2FBeERqQ3dqckZpTmlueXZL0gGyAUFVX3lxTE91cDU0SW40Q2NxNHlNLXNkTjNNVVcxdDNtT3Jjek9vdVUzbkxuaU1odWxEQnRIWmhVd1hzSkk2R3hGQjd0NjJTUHJETFZpcTNpenpEYUtNUllqU2dCZlQ3X1k4MEl2ZEtiY0V1MU9LYURMM0RIVHo0czNLTVVORnZ4UkNJbVNJbjZreWlDZGFlTW5GZHl1ZWdaM0x4LUl5WWxTa0xUUklzRDdyWDRqODNZTVE?oc=5"
-        },
-        {
           "company": "Poetic",
           "amt": "$50M",
           "date": "2026-06-10",
@@ -10129,13 +10090,8 @@
       "sectors_detail": [
         {
           "name": "Enterprise software",
-          "n": 8,
+          "n": 7,
           "companies": [
-            {
-              "company": "Transition Ventures",
-              "amt": "$150M",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjR0anhzaVBTTFhMZ1I5Z25saDdia3BTQTItYzhVR05wRmR3bG9Yc2J1ZTZVX0NhZmZaR0xoODhUNXdTWlJqY1lhQ3Ezb0FGM2FSLXE4UEVXWkNYVmtIeWVnamp1WGV6UTk1REJ6ajVhZEpUZEF5c29TeHlxcFpvYmtkY1RmczgweFpIVXI1ZUM1ejVIaHdNeU9ZS2FBeERqQ3dqckZpTmlueXZL0gGyAUFVX3lxTE91cDU0SW40Q2NxNHlNLXNkTjNNVVcxdDNtT3Jjek9vdVUzbkxuaU1odWxEQnRIWmhVd1hzSkk2R3hGQjd0NjJTUHJETFZpcTNpenpEYUtNUllqU2dCZlQ3X1k4MEl2ZEtiY0V1MU9LYURMM0RIVHo0czNLTVVORnZ4UkNJbVNJbjZreWlDZGFlTW5GZHl1ZWdaM0x4LUl5WWxTa0xUUklzRDdyWDRqODNZTVE?oc=5"
-            },
             {
               "company": "Poetic",
               "amt": "$50M",
@@ -10194,7 +10150,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "first-round": {
       "name": "First Round",
@@ -10317,7 +10273,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "essence": {
       "name": "Essence",
@@ -10350,7 +10306,7 @@
           "linkedin": "https://www.linkedin.com/in/timchen"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "pear": {
       "name": "Pear",
@@ -10379,7 +10335,7 @@
           "linkedin": "https://www.linkedin.com/in/mar-hershenson-b21395/"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "yc": {
       "name": "Y Combinator",
@@ -10457,7 +10413,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "energize-ventures": {
       "name": "Energize Capital",
@@ -10516,7 +10472,7 @@
         }
       ],
       "partners": [],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "kleiner-perkins": {
       "name": "Kleiner Perkins",
@@ -10684,7 +10640,7 @@
           "linkedin": "https://www.linkedin.com/in/joubin-mirzadegan-66186854"
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     },
     "coatue": {
       "name": "Coatue",
@@ -10720,7 +10676,7 @@
           "linkedin": ""
         }
       ],
-      "generated": "2026-11-27"
+      "generated": "2026-11-28"
     }
   }
 }
