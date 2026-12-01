@@ -1,83 +1,13 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-01",
   "window_days": 45,
   "counts": {
-    "actionable": 1,
-    "watchlist": 3,
+    "actionable": 0,
+    "watchlist": 0,
     "excluded_off_thesis": 0
   },
-  "actionable": [
-    {
-      "company": "Zenzap",
-      "desc": "Applied AI agents",
-      "theme": "Applied AI",
-      "vertical": "",
-      "stage": "Series A",
-      "amount_m": 44,
-      "investors": [],
-      "date": "2026-10-15",
-      "link": "https://zenzap.co",
-      "domain": "zenzapizzeria.ca",
-      "tier": "actionable",
-      "fit_reason": "Series A ($44M) — sizable A, likely at/near the ARR floor",
-      "source": "funds",
-      "connections": [],
-      "connection_status": "no connection surfaced — good to flag"
-    }
-  ],
-  "watchlist": [
-    {
-      "company": "Confido Health",
-      "desc": "Healthcare & bio AI",
-      "theme": "Precision Applications",
-      "vertical": "Healthcare",
-      "stage": "Series A",
-      "amount_m": 12,
-      "investors": [],
-      "date": "2026-10-15",
-      "link": "https://confido.health",
-      "domain": "confido.health",
-      "tier": "watchlist",
-      "fit_reason": "Series A ($12M) — track for the next round",
-      "source": "funds",
-      "connections": [],
-      "connection_status": "no connection surfaced — good to flag"
-    },
-    {
-      "company": "Swamp Club",
-      "desc": "Applied AI agents",
-      "theme": "Applied AI",
-      "vertical": "",
-      "stage": "Seed",
-      "amount_m": 7,
-      "investors": [],
-      "date": "2026-10-15",
-      "link": "https://swamp-club.com",
-      "domain": "swampclub.org",
-      "tier": "watchlist",
-      "fit_reason": "Seed — early; track for traction",
-      "source": "funds",
-      "connections": [],
-      "connection_status": "no connection surfaced — good to flag"
-    },
-    {
-      "company": "Rivero",
-      "desc": "Fintech & payments",
-      "theme": "Precision Applications",
-      "vertical": "",
-      "stage": "Series A",
-      "amount_m": null,
-      "investors": [],
-      "date": "2026-10-15",
-      "link": "https://rivero.tech",
-      "domain": "riveroakcharterschool.org",
-      "tier": "watchlist",
-      "fit_reason": "Series A — track for the next round",
-      "source": "funds",
-      "connections": [],
-      "connection_status": "no connection surfaced — good to flag"
-    }
-  ],
+  "actionable": [],
+  "watchlist": [],
   "enriched": false,
   "enriched_at": null
 }
