@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-03",
-  "count": 187,
+  "generated": "2026-12-04",
+  "count": 185,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 187,
+    "total_raises": 185,
     "early_raises": 79,
-    "total_cap_m": 12448,
+    "total_cap_m": 12408,
     "early_cap_m": 2453,
     "stage_counts": {
       "Pre-seed": 4,
       "Seed": 38,
       "Series A": 37,
-      "Series B": 25,
+      "Series B": 24,
       "Series C": 7,
       "Series D": 4,
-      "Venture": 65
+      "Venture": 64
     }
   },
   "raises": [
@@ -1952,28 +1952,6 @@
       "stage": "Series A"
     },
     {
-      "company": "Hypernative",
-      "amount_m": 40,
-      "date": "2026-06-06",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wLTJ3aGZpYkxlNVh0RWVENlczSXBkMXk4TjJQSzZTbEtYcTFBS2U1YmJkQ3NOdFRWRjRVdWVmYkZDWGh3LW1xNnlDWmFXcXBUR3R4OVdLUUozWExzTnFZWVgyQzROVUJRUC12bzdR?oc=5",
-      "investors": [
-        "Boldstart"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series B"
-    },
-    {
-      "company": "Cross-Appeal",
-      "amount_m": null,
-      "date": "2026-06-06",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFlCeHo5M2dRWGdiYXQwaEowWmtHanotdER2S0R1clhTNHNwUVNfNjRjQTc0eUtaamJJR096TE5uQTNhX0hzOFpYRGtIVUVsOXBkWHQta2NPYk1qb2NsQTduQUlVc3Q2Tjk0UEk5NFkyWldZa0hUTm9mUGtlWV9MQThQbGZzS25oUU40Mko0MA?oc=5",
-      "investors": [
-        "Conviction"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
       "company": "Collate",
       "amount_m": 95,
       "date": "2026-06-05",
@@ -2011,7 +1989,7 @@
       "company": "Adaptive Innovations",
       "amount_m": 60,
       "date": "2026-06-02",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWXZJbjVYX180aUJWMlRfV0otSVFUaGJvaWlKb1hhUldDV1k0TFFyYjVaNlFmOEVuSHkwaWM2dnpWTWs5VFFRZ2lSbUt2XzFBXzl0NkVwTHpTMFNIR005b0d5VUlXNk43ZGdqdklud1JGbUtPM1ljdWRma21QVExEQkdmTXVBdTlGRDU1TVV1TUpiMGtrX25LMTV6eHdzSmvSAaQBQVVfeXFMTk8zWkZDY1Zvd0tNZnhLLUx4aG9CcVpVc1g1NW1BU1Q1YkRpdVBqRUhBQlZLVDQ5Vk1lQkZTV09PWXlxQzB5OUJBNkduRWRhd09Bb0ZRU2lpLVQzMEJ3TEJEbGRSdVJFd21RYVpYTW9aQldwekREaVo5UWxkblNzMFVkMFBRdU81QUhjbGpab3lPNGtBZGZjeEVCV3hTdTVuQkx5Zzk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFJXOGkySHZaVnctbUNsRmF5MGZFZzRZNFJHMlBoWHlMMDJfOF9fNmRGUUNFdHliSFJHUFI1QnlNd3FZb3BXeFRVc0VxcXZMdng1cmNQUlpTc1VNMVJqQksydjZwR2l3UkJ3MXdqM3hfekhDam5hZDdvdkV3MVJkUnFmQm81V244V2ZwNV9VaXg1UQ?oc=5",
       "investors": [
         "Bain Capital Ventures"
       ],
@@ -2044,7 +2022,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 95,
+      "count": 93,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -2248,8 +2226,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 95,
-      "cap_m": 6035,
+      "count": 93,
+      "cap_m": 5995,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -2859,7 +2837,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-12",
+    "since": "2026-11-13",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2963,8 +2941,8 @@
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -8,
-        "now": 95
+        "delta": -10,
+        "now": 93
       }
     ]
   }
