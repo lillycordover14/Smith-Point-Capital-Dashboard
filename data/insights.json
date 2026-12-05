@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-04",
-  "count": 185,
+  "generated": "2026-12-05",
+  "count": 183,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 185,
-    "early_raises": 79,
-    "total_cap_m": 12408,
-    "early_cap_m": 2453,
+    "total_raises": 183,
+    "early_raises": 78,
+    "total_cap_m": 12163,
+    "early_cap_m": 2358,
     "stage_counts": {
       "Pre-seed": 4,
       "Seed": 38,
-      "Series A": 37,
+      "Series A": 36,
       "Series B": 24,
       "Series C": 7,
-      "Series D": 4,
+      "Series D": 3,
       "Venture": 64
     }
   },
@@ -1952,17 +1952,6 @@
       "stage": "Series A"
     },
     {
-      "company": "Collate",
-      "amount_m": 95,
-      "date": "2026-06-05",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzFZNDRYWFVndVd5YXRwUmJNLVEtZU5JaTFWemJRSnNhSHlJTkQ0SW1pTVBEY09MWFFER1N2RG9acGJ1bVBFRm40ZDA4MmR2d1kxREpkUFZLRFZsQXpjVUUzLTRlNWRCbXVUNzl4djAzeWc4RW5qVEFxVWRDWnF4TEplVHRaMkk4U0ZDa3lUM2JybzJyRng4QlBITWZCRXhNMHR3VXFzN1VibEFwQUV2RHBmQkHSAboBQVVfeXFMUDlfb0pkYWREOGZWWjNQRWR5SmJ1UmlYT29kaE9GckxGRFNxWHhtNmZUYlZxX3ZQNmpleUxxckctRTAxS3FTbTdzZ1F5V3NfeWlWTjdaQU1MLThTRkp2SkNHbVNnRDlVbDhxcS1QamJhVG0wY1E0T1pvanZBYzRsUmxhWjNfN0I1U0NDQThUcEV5aWhScDdZaXVhaGIyd1YxQmQyR0YtX0VCTWdLREs4YV9fQm1sVnNhQldR?oc=5",
-      "investors": [
-        "First Round"
-      ],
-      "theme": "Healthcare & bio AI",
-      "stage": "Series A"
-    },
-    {
       "company": "Generalist AI",
       "amount_m": 400,
       "date": "2026-06-04",
@@ -1973,17 +1962,6 @@
       ],
       "theme": "Applied / horizontal AI",
       "stage": "Venture"
-    },
-    {
-      "company": "Factorial",
-      "amount_m": 150,
-      "date": "2026-06-03",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWU5dEllUWV3X2VLUDNlWlVhR3F4Zlptcmc1R3BIcjI0cDh0UVZ4R1F3UUM0WnRsNXlOQXV2OXg1MDAxNHNFYU5obEQwcXVFLTZIU0RwYTZNSHJxTDl2bGR4bjZXZFJxb2I1Q3VvX21pRnhWb21NZWU2Q1RfQnZLRmx4N0R5bTRoQ3NWWGhIYVZUbWZNcFlRMDhpVUZNYm9VbW9GWkJQOVRzLVh3WllvRHRyckdjMVllNV9hVUpBcVV3WkJiZEFabG4zVjVOSkhrLVRxcNIB2gFBVV95cUxOcDE1WFV2UFBjNXQyLUdmQTZ1ZHU1RWlpM3pBRTRTWVhOUFo2UTJ0elE5cUVKNFdUaXRnNkgzc0d6U285WWVKTlE5aVB3Y29HX2VlcFluaEtweDd4N0o4N1pJS0g4dEVuUlRvNV9nVkhxYXRSS3BaWU03MDZXb1NhbUdfcjJST0pFQUhnTXJJT3k0RWtsdHlVSDNjVmpYZkRrVUxwemZfa29ydFdnZXF3YlZrbHRMS0puUnFEbU92SUdKLTZrdzI0X1JkVjlGb3pBNjJtdTZQRS1sQQ?oc=5",
-      "investors": [
-        "General Catalyst"
-      ],
-      "theme": "HR & workforce",
-      "stage": "Series D"
     },
     {
       "company": "Adaptive Innovations",
@@ -2034,7 +2012,7 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 16,
+      "count": 15,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -2156,14 +2134,6 @@
       ]
     },
     {
-      "theme": "HR & workforce",
-      "count": 2,
-      "examples": [
-        "Dougs Compta",
-        "Factorial"
-      ]
-    },
-    {
       "theme": "Sales & GTM AI",
       "count": 2,
       "examples": [
@@ -2185,6 +2155,13 @@
       "examples": [
         "Aatmunn",
         "Loops"
+      ]
+    },
+    {
+      "theme": "HR & workforce",
+      "count": 1,
+      "examples": [
+        "Dougs Compta"
       ]
     },
     {
@@ -2240,8 +2217,8 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 16,
-      "cap_m": 655,
+      "count": 15,
+      "cap_m": 560,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -2837,7 +2814,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-13",
+    "since": "2026-11-14",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2880,11 +2857,6 @@
         "now": 3
       },
       {
-        "name": "HR & workforce",
-        "delta": 0,
-        "now": 2
-      },
-      {
         "name": "Sales & GTM AI",
         "delta": 0,
         "now": 2
@@ -2925,19 +2897,24 @@
         "now": 5
       },
       {
+        "name": "HR & workforce",
+        "delta": -1,
+        "now": 1
+      },
+      {
         "name": "AI dev tooling",
         "delta": -1,
         "now": 1
       },
       {
-        "name": "Healthcare & bio AI",
-        "delta": -2,
-        "now": 16
-      },
-      {
         "name": "Energy & climate",
         "delta": -2,
         "now": 7
+      },
+      {
+        "name": "Healthcare & bio AI",
+        "delta": -3,
+        "now": 15
       },
       {
         "name": "Applied / horizontal AI",
