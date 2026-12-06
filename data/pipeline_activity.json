@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "companies": [
     {
       "name": "Salient",
@@ -63,6 +63,13 @@
       "slug": "netbox-labs",
       "updates": [
         {
+          "date": "2026-12-04",
+          "category": "Blog",
+          "title": "Post-Quantum Migration Starts With an Inventory",
+          "link": "https://netboxlabs.com/blog/post-quantum-migration-cryptographic-inventory/",
+          "source": "Blog"
+        },
+        {
           "date": "2026-12-03",
           "category": "Blog",
           "title": "Meet the NetBox Ansible Collection 4.0 for Ansible and Red Hat Ansible Automation Platform",
@@ -123,13 +130,6 @@
           "category": "Blog",
           "title": "NetBox Visual Explorer: See Your Infrastructure in One Place",
           "link": "https://netboxlabs.com/blog/netbox-visual-explorer-network-visualization/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-11-06",
-          "category": "Blog",
-          "title": "Meet Andrew Gormley: Designing What’s Next for the NetBox Labs Platform",
-          "link": "https://netboxlabs.com/blog/meet-andrew-gormley/",
           "source": "Blog"
         }
       ],

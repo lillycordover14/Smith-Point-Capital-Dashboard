@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-05",
-  "count": 183,
+  "generated": "2026-12-06",
+  "count": 180,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 183,
+    "total_raises": 180,
     "early_raises": 78,
-    "total_cap_m": 12163,
+    "total_cap_m": 12011,
     "early_cap_m": 2358,
     "stage_counts": {
       "Pre-seed": 4,
       "Seed": 38,
       "Series A": 36,
-      "Series B": 24,
-      "Series C": 7,
+      "Series B": 23,
+      "Series C": 6,
       "Series D": 3,
-      "Venture": 64
+      "Venture": 63
     }
   },
   "raises": [
@@ -1907,43 +1907,10 @@
       "stage": "Venture"
     },
     {
-      "company": "PointFive",
-      "amount_m": 60,
-      "date": "2026-06-08",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXRUWmNjaldmLTVSanpRNEpqM1JQeGpHVHFOOFhmSkNaM2hsX1NUZlhfbTdueXU4bUNuTlhMeWE1VUFJNUJWUWUxRERVSmZxWXNPTXVkM28zanBjY2VuY2xLNlBaR20zajk5dE9ac0dSc1lyeVJqcE9RUXBLYzJSWG0tbw?oc=5",
-      "investors": [
-        "Accel"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series B"
-    },
-    {
-      "company": "Stepful",
-      "amount_m": 55,
-      "date": "2026-06-08",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN2VFM1EzVjM3bVVMRy11MTNCODdFZXJXN0NuQjZYTEgwRmJfRzR4SmRWcHg1N0ZuNjdlb1NDVmF0MWUxNm43d2RDbEFPbXdwdndyVXgzSThEclNmY2c2TF9JbUFPbkxxcXI2NXFxVWZ6WFY1VWtra0txVE9SUzVjREtfNmdxbDZDUF9vdUVzRE9BVVMtSDZZR2FOa3pKVG5XU21IYkxCMnNjV0pRMER0aUVGYjRQZE80ODJqOGZqVUhDcnF5Tm9hOV9jYVZhQQ?oc=5",
-      "investors": [
-        "Oak HC/FT"
-      ],
-      "theme": "Healthcare & bio AI",
-      "stage": "Series C"
-    },
-    {
-      "company": "A Security",
-      "amount_m": 37,
-      "date": "2026-06-08",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NWlFSYUIzSDRNUW02NEpVdjBJRlRRS1hFVU9YdmZ5bUZfWFZYTEg5RFJWcUhDZ2JkRGRBaUM5VTVmSk9ZOG00cXZHbmlZS1pFSFJvdFE5Vkk5RG1tTTNvMmFUT0VudERz?oc=5",
-      "investors": [
-        "Lightspeed"
-      ],
-      "theme": "Cybersecurity",
-      "stage": "Venture"
-    },
-    {
       "company": "EDGE Markets",
       "amount_m": 29,
       "date": "2026-06-08",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblh1LWJCMVE1TGZ0WU5oSGhHdmloMFZHTmtTSjNxRkt4YjFqclpXdllHb3k0WHRUQWJmZDdvNUN4N0J6VEdIUFRIYm1CM0NsajRwWXNIZnA0QmM4VWtqYUh1akJvYTNHRG5RLTJKS251TGVCMjdMZGo4V2xlLWg0enVfZVpPOXh0aGR3T1l3OWlfQmd2dkJjb1hOVkxfczEwb0V3cHJUOVQxRVVmXzJJbQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajY5UTZ1WjFpeEoxZ2wzWVYxbzhRMDg0STZFRlNqNGdaRjJibGZBRy1IV2pfbkZfTHVBRjdEZl9DbElHWWFDTFRoRU01a01hQVFuQ3p2OFJyUWt2dkZ4MmRQQXRkNEp6NzFqeEhVd1B2UjR4TFBuZmNqNGVaVFJQZFNvOERJS2tWQW1YZQ?oc=5",
       "investors": [
         "Bullpen Capital",
         "CoinFund - FinTech Global"
@@ -2000,7 +1967,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 93,
+      "count": 92,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -2012,7 +1979,7 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 15,
+      "count": 14,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -2083,17 +2050,6 @@
       ]
     },
     {
-      "theme": "Cybersecurity",
-      "count": 5,
-      "examples": [
-        "Augur",
-        "Reach Security",
-        "Azul",
-        "Twenty",
-        "A Security"
-      ]
-    },
-    {
       "theme": "Financial back-office & compliance AI",
       "count": 5,
       "examples": [
@@ -2102,6 +2058,16 @@
         "PickTrace",
         "Leela",
         "Besso"
+      ]
+    },
+    {
+      "theme": "Cybersecurity",
+      "count": 4,
+      "examples": [
+        "Augur",
+        "Reach Security",
+        "Azul",
+        "Twenty"
       ]
     },
     {
@@ -2203,8 +2169,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 93,
-      "cap_m": 5995,
+      "count": 92,
+      "cap_m": 5935,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -2217,8 +2183,8 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 15,
-      "cap_m": 560,
+      "count": 14,
+      "cap_m": 505,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -2300,19 +2266,6 @@
       "top_stage": "Venture"
     },
     {
-      "theme": "Cybersecurity",
-      "count": 5,
-      "cap_m": 187,
-      "examples": [
-        "Augur",
-        "Reach Security",
-        "Azul",
-        "Twenty",
-        "A Security"
-      ],
-      "top_stage": "Series B"
-    },
-    {
       "theme": "Financial back-office & compliance AI",
       "count": 5,
       "cap_m": 26,
@@ -2324,6 +2277,18 @@
         "Besso"
       ],
       "top_stage": "Seed"
+    },
+    {
+      "theme": "Cybersecurity",
+      "count": 4,
+      "cap_m": 150,
+      "examples": [
+        "Augur",
+        "Reach Security",
+        "Azul",
+        "Twenty"
+      ],
+      "top_stage": "Series B"
     },
     {
       "theme": "Vertical SaaS",
@@ -2498,14 +2463,6 @@
           "date": "2026-06-18",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWxjeENoWFphcmFYTzBrM0FQU2FhZUtZc1hDdGt6ZEg4VC0yYXNMdG9aSldIOWp1bXVSbHlzZE8wUENZbkJhQnFNSElDRzBLS0stOWpWOXlVOVlfc2RPT0U4dUcxS2tKLXdfaVdhcEZsbjBDTEowai1oMm5ocm1VX001elRqMmdyVmxhSEwwc21vcEFTbjhNQ0RRc1pDUk1YSGtiN3M0OWFBaGlnd2F2U3JmYWs3UdIBuwFBVV95cUxNcVBpYUVwUk5BSWdsUmtUSjRhbkswWEh6Rmx5eldvYWxTLWhQZFozaHFQZEhBaUN3R0l1WGY1UlZIbk5vS0xPNTJVU19MY0QzSGg2UXhqaXVYLWs5dVVsM1NNZGtUTGtpcDlCVFl3b0w5QklBLUtIS2ZBcFl4RWpsNV9nbXR1NlBxQ2szOXdmbXpLU21uOXFucVlqcGVCXzNhamJXSFpYM0VvX3h4VDNRS1E0Y3cwYWhkZmRz?oc=5",
           "theme": "Cybersecurity"
-        },
-        {
-          "company": "PointFive",
-          "stage": "Series B",
-          "amount_m": 60,
-          "date": "2026-06-08",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXRUWmNjaldmLTVSanpRNEpqM1JQeGpHVHFOOFhmSkNaM2hsX1NUZlhfbTdueXU4bUNuTlhMeWE1VUFJNUJWUWUxRERVSmZxWXNPTXVkM28zanBjY2VuY2xLNlBaR20zajk5dE9ac0dSc1lyeVJqcE9RUXBLYzJSWG0tbw?oc=5",
-          "theme": "Applied / horizontal AI"
         }
       ],
       "early": 1
@@ -2666,14 +2623,6 @@
           "date": "2026-06-09",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnhuMGp4U2hWNW01emRJOGNaZW5OMjJnOWpSTW1pOEFNNTNhUHhWQWdKLS1iODRRVklQSlV4Yld2NG9kU2JqQ3lvem9YMDZIalpwTGQ0b0lUcmVBTThkdHRXdUw4MEZnWUN0NzQ4aWROMlIxdFVPQVFJaFVxUmtYSWhzakNaUkRDSVgyY08wTnBRVFlWOXlQUEdLN3lXSUtLQjU2M0ZIeG9wdGRMSl9KWE55M0YzMnVwWm1fMUt1RHI?oc=5",
           "theme": "Applied / horizontal AI"
-        },
-        {
-          "company": "A Security",
-          "stage": "Venture",
-          "amount_m": 37,
-          "date": "2026-06-08",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NWlFSYUIzSDRNUW02NEpVdjBJRlRRS1hFVU9YdmZ5bUZfWFZYTEg5RFJWcUhDZ2JkRGRBaUM5VTVmSk9ZOG00cXZHbmlZS1pFSFJvdFE5Vkk5RG1tTTNvMmFUT0VudERz?oc=5",
-          "theme": "Cybersecurity"
         }
       ],
       "early": 3
@@ -2814,7 +2763,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-14",
+    "since": "2026-11-15",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2892,11 +2841,6 @@
         "now": 1
       },
       {
-        "name": "Cybersecurity",
-        "delta": -1,
-        "now": 5
-      },
-      {
         "name": "HR & workforce",
         "delta": -1,
         "now": 1
@@ -2912,14 +2856,19 @@
         "now": 7
       },
       {
+        "name": "Cybersecurity",
+        "delta": -2,
+        "now": 4
+      },
+      {
         "name": "Healthcare & bio AI",
-        "delta": -3,
-        "now": 15
+        "delta": -4,
+        "now": 14
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -10,
-        "now": 93
+        "delta": -11,
+        "now": 92
       }
     ]
   }
