@@ -63,6 +63,20 @@
       "slug": "netbox-labs",
       "updates": [
         {
+          "date": "2026-12-08",
+          "category": "Blog",
+          "title": "Planning the Post-Quantum Migration From NetBox",
+          "link": "https://netboxlabs.com/blog/post-quantum-migration-plan-ansible/",
+          "source": "Blog"
+        },
+        {
+          "date": "2026-12-07",
+          "category": "Blog",
+          "title": "Building a Cryptographic Inventory in NetBox",
+          "link": "https://netboxlabs.com/blog/building-a-cryptographic-inventory-in-netbox/",
+          "source": "Blog"
+        },
+        {
           "date": "2026-12-04",
           "category": "Blog",
           "title": "Post-Quantum Migration Starts With an Inventory",
@@ -116,20 +130,6 @@
           "category": "Blog",
           "title": "After the October Surprise: Why Automated Patching for Infrastructure Starts with a System of Record",
           "link": "https://netboxlabs.com/blog/automated-infrastructure-patching-system-of-record/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-11-10",
-          "category": "Blog",
-          "title": "How to Build Change Processes That Minimize Network Outages",
-          "link": "https://netboxlabs.com/blog/how-to-build-change-processes-that-minimize-network-outages/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-11-10",
-          "category": "Blog",
-          "title": "NetBox Visual Explorer: See Your Infrastructure in One Place",
-          "link": "https://netboxlabs.com/blog/netbox-visual-explorer-network-visualization/",
           "source": "Blog"
         }
       ],
