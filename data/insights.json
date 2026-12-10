@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-08",
-  "count": 167,
+  "generated": "2026-12-10",
+  "count": 154,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 167,
-    "early_raises": 74,
-    "total_cap_m": 11072,
-    "early_cap_m": 2295,
+    "total_raises": 154,
+    "early_raises": 68,
+    "total_cap_m": 9796,
+    "early_cap_m": 2064,
     "stage_counts": {
       "Pre-seed": 2,
-      "Seed": 38,
-      "Series A": 34,
+      "Seed": 37,
+      "Series A": 29,
       "Series B": 23,
       "Series C": 5,
       "Series D": 3,
-      "Venture": 55
+      "Venture": 49
     }
   },
   "raises": [
@@ -1599,151 +1599,15 @@
       "stage": "Pre-seed"
     },
     {
-      "company": "SonoThera",
-      "amount_m": 125,
-      "date": "2026-06-12",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVh4bGVxN3k2T19vWWVXeDRWcGtWaXJtRERqTTlBbE1TMzlBV3Bma3Q1OFJXUXROdS1fZmpKOGV5S1VVYWlmVGloYWt3YXZZbHA0NEIyR1BLTkNsaEVjRWRIVUt6WmpGSlNFR2w2c2F3VEF1aHVrVHl1TlZUcER4UWxoNzIxOE1iTWxmeW03QVVlbm1zM2JYUE95LU84NkUwZW5OcENVeHQxVnVtZEVoejJPTXlVSDc2cEdOeA?oc=5",
-      "investors": [
-        "Vivo Capital"
-      ],
-      "theme": "Healthcare & bio AI",
-      "stage": "Venture"
-    },
-    {
-      "company": "Theker",
-      "amount_m": 85,
-      "date": "2026-06-12",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kaVVrbVl6dTlOQzJ6d05LbjVJc2U5MURJemgyLW1hQ1Y0Y1hEM1k2eHRyRVk5Q2ZCelRURHM1Vk03Q2hyektNdFdYU1pVNUlmT3R4RGI3NU1uYzY1RXRkd1VsbWViZGVaeHk0RU1yZ3VUb0hIOVlpdUlVZmJVUG8?oc=5",
-      "investors": [
-        "CRV"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series A"
-    },
-    {
       "company": "ChatSee.ai",
       "amount_m": 6,
       "date": "2026-06-12",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2xwcm1EODVvT3RKUmI2UkpnSDMtWm0wdEdYNE4xUzNLUV9fVHJDeFRZQ2hDNmFKN0dHVjRDMzNWRVNLU0xMcHJ1MldGLWV1N1g1XzhqME1YYkgzSFV4TlBqcGw3VUNxUzc3VUVoaV9ONFM1ZWdsNmFOdWJoMVNSZzBqdW9LVlpWVFVJYW5aMHQyNmFEZG1uemZqWFRKV0tRakl3X1NHbEJGSTZSaXFLVTVwYWY5QVpwNXNnRHF0TlZQZjdmTTlFbHZVU2thdjhtMGlDemJEc0d0ZjlBeElrbnJSUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCNWtMOTFSbW84OXdNZlJJME9XWjZHMFJmVUlicVlXSk0xazQzUEpWel9jNU01QWFzUjZtR1IxVVloMlZDLTFUVW5GT3h1cEptV3FJLXdvaG5CbE9DNzA1SmIwcjBSNGpSVDRUalJwb09FZnFCck5ZUWd3?oc=5",
       "investors": [
         "True Ventures"
       ],
       "theme": "Applied / horizontal AI",
       "stage": "Venture"
-    },
-    {
-      "company": "Maneva",
-      "amount_m": null,
-      "date": "2026-06-12",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeWE5MU9VSmlUanpjd1ZSM012OERFak9xcDNSMkhycEo3TG9XS1VGMG9ZcE9zX3lvWDhINmlYTmtGemZkTXpKUnhsX2JoYk8zdzI2ejVRWnlnQmNLbEZGN3VqUU5fZHA1SHdNdUJPVmp6LXpvQWIzSkM5UTVKc3loQm16dzg2bTl3ck8yVk4yR2R2VjZCUW1waXZVSQ?oc=5",
-      "investors": [
-        "U.S. Venture Partners"
-      ],
-      "theme": "Physical AI & robotics",
-      "stage": "Series A"
-    },
-    {
-      "company": "Digital Asset",
-      "amount_m": 355,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUFRX0FmMThyeVV3NUhVZzVDUnFFSGQybG5vWWNEUkpGeFF6WGMtVmZodXZNRjQwaVFOVlNzbWhDTXY3SGJSZ0tER0JBUHE5YTdsbzN4TkNYa2Vwc0ZyeDdJNDFmd2JaaTZ2eHhOZlNjRnprSWxZbFJEajlqNVhZY0RFTVQ2VFdZV3ZnV0R3?oc=5",
-      "investors": [
-        "a16z",
-        "a16z - The Defiant",
-        "a16z crypto - FX News Group"
-      ],
-      "theme": "Crypto & digital assets",
-      "stage": "Venture"
-    },
-    {
-      "company": "Canton developer Digital Asset",
-      "amount_m": 355,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGp4NVRPbTBJY1VrTXNyVjd4RTJWX2tLZ2ZfT3ktLU1PbzRId2xITFBJY1lfQ090Q1B2ME9kdFhDeWdUNklpdUstOVduNF9ScDR4VFJwTGVid2oybEdtYmRQVFA1N2laeEZoVlY1QWhNdGFieTNYcnJYd09ybTVxWHUyZGd2TnVOdFZQdWhReWVCeE1VTDZ1QUtxcFdleE1hWmtCOGZXUnZTRk9J?oc=5",
-      "investors": [
-        "a16z",
-        "a16z crypto - ledgerinsights.com"
-      ],
-      "theme": "Crypto & digital assets",
-      "stage": "Venture"
-    },
-    {
-      "company": "Koho",
-      "amount_m": 130,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZURxYTk4S192Rk1sc3hxNEMzb2tTN1BQM0EyRWZqNWdkRnFPc3pYVkQ1UE43Nk9IZmExXzdJcS1NZGpQSUFaNzdMOWJoVEQweThUOEg5ZGJkTWYtQ3ItczZwR3N2MFRKOVJ3bmVzZ0JKU3ViUGhaalNLSnZPUXJMX0VyY1hRczM3Rzh2NEFiNDh0MFZLRjdwdURIUld0Zw?oc=5",
-      "investors": [
-        "Riot Ventures"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
-      "company": "Current",
-      "amount_m": 80,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbVViZDhqLThrMVJCWFB4Mjc4NXNwc01pWm84TlN1NEQzZ01YYzFSbHRZa183eFFFOUJ1YUtuRVozRE5QQlpxdTRVeGJEbzFjblJFd0QtNktKMlFzajNyOXRoNG1CTHFDRDMxWF8waGNHR2JUbDc5SklDcHRTZHpuZjVpNEFaeTJuUTJyVHlGZ01KcHp5VTI1cjRBeGd6YUFESHFtemlnbG50d0JGMUxicHJnT0QxdUpvbGo1Nmk4cEV1VzhBYngwaEJFT1Y4REtjODhVaGJIVXVXT0NPMG1OOGFvelRrZXcyQWd1MTkyV2ZVMk1o?oc=5",
-      "investors": [
-        "Foundation Capital"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series E"
-    },
-    {
-      "company": "Endurance Energy",
-      "amount_m": 54,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd180SEh4cFJmWW03cWJDOFU5bmwzanJ6VmxQeFR0SEExN01MbEZWNVh3b0ZsTDVpOU03R0tPTzZlY2kwSl9QRjZCQkV0SkxjR1VuM1NWRGFxN3YzNEQ3bHRLQ3JzMFI3Yjd2MWwwQlQwSFBtUHFTWTduQi1pSGxRd1BSaEhKenIwSTNiZTZ4WXF6OHFLUEZLR2pOZ25panhUZkUwekFCR1EyZw?oc=5",
-      "investors": [
-        "Riot Ventures"
-      ],
-      "theme": "Energy & climate",
-      "stage": "Series A"
-    },
-    {
-      "company": "Turnout",
-      "amount_m": 35,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVpXOEtfVUFtdHhLa0lIUEN0dURPYTJzVzZudldUNjhqaHZzNEhrQWFNMVZSazkwa0NVZ0p0aTVfSjZKakpHNWhWSmRVWW1seEpHSHhyRHo0SW1ERW5nVVFlZlp2OGh0bHEyX21jNVQ4dWNhSWZrZXpZNkhqb1NINGYyZ1lvUEVnTXVLdDktbFI2VTZZelRpNUs5V3NVVFl5RmZ5XzRJcWVaOFZqR1RNajh5cTFvM1BvZlk3a3ZUbmpCQUFTR0JPSy10RGtvcFA5NFd6TA?oc=5",
-      "investors": [
-        "Mangusta Capital"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series A"
-    },
-    {
-      "company": "Artis",
-      "amount_m": 7,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tS2ZOeUZIaFMzUWxGRDNKSGRmTk82S0hoZHJJbWJRc2hZYjAxMHp3eERqaEdQVjBVQlVuSHVWOXhVUlhWclV4aFZOek1vdjRGTGdxUkVHcG96YWJBSXlkRVlHNE5hSEduRzJLdXhaQnZzMHRGRVVwblROVG9rN1k?oc=5",
-      "investors": [
-        "LiveOak Ventures",
-        "Their Craft - Yahoo Finance"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Seed"
-    },
-    {
-      "company": "Wimbledon",
-      "amount_m": null,
-      "date": "2026-06-11",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2hxT2o1S2xlVnRiTDFXZ1VBWGVjcUd4M2xBTUxUaUVjaGlLRlI1RUtndHByZjNLS3gyWHBMVExfNURlZTlraDc1dWR6MzQzNGVPWTMzbmNhZnROcC1FY3g1cGJWTHhUMlp0YkplX2sxY09VMkRuV1NDQ2xEeklrd09sSzNFa3JyT1h6aVlycnRwQnlTQndFY1JyVGxrV3c5amc?oc=5",
-      "investors": [
-        "First Round"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
-      "company": "Poetic",
-      "amount_m": 50,
-      "date": "2026-06-10",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jNVRJYXFQc09xT2hvcE9JaG1CRWNkdDNIWDR4NmtLTkU4RG9hNEt3UlhGZm5Ybkc3dHdzdXBBeVdSUXpGU0Q0SU5qc1pkRXc2ZDhOektaVVRscEVRMGxDcjR1dkNJY3hlb0I2dm0wLU1odTR1TThOZ2lPX1dfX0k?oc=5",
-      "investors": [
-        "Kleiner Perkins"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series A"
     },
     {
       "company": "Morpho",
@@ -1761,7 +1625,7 @@
       "company": "Sandstone",
       "amount_m": 30,
       "date": "2026-06-09",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXhreG50NjJNZWhmRkNfbTlTd2djdjZIbndVWUlaX250dEY2VWtLc1VxSlA1Slh0OUVkeVhyS2gxa1NyZXJuZFJZTWFvRE1jalFfVVZVNm1NdWlINnNaa2tFUmtZS2lyOG5rd1B0THROUUd5TGc2Nzh5dm1kbzUtVFUwWEtreU5NVlRJYlJyWFpEaWdqMG5WaVlBb1k0a1NLOWR3V0J1SkN4V1VaX3RLMNIBtgFBVV95cUxOVGpLRnA1NkdyZmpvTm9KZ2dfS3J2WkhlQTA3ckZGVlY5aU1xTFVMVFB3am1sWTlLM3ozWG1sZ1M5YTVkQzJLbTBaQlZVTldQMmJkV01jamhPOUkzZ3VlMHlYelFEWlVmT0Y0V3F6dEtZR2M5MjNRQmF0UGYwUjV5NkR0OWJxTTJCbWNhTUo0dEw3YWgzNk5DNkgxV25CaTNWZ0hhbTR5T2c0eWxLenNGbW53UlJrQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5b2lGaVR4MThTdnNHc0dLZnJ6ZHR1SzBzckFvNFRoVkR0WldfcVZ3R3JOUkxuTmJPYTNlQUlaTmYtYWdzLW9CQTV0aDJVd3hkWFVUR3M4SEU?oc=5",
       "investors": [
         "Lightspeed"
       ],
@@ -1769,21 +1633,10 @@
       "stage": "Series A"
     },
     {
-      "company": "Stars + Honey",
-      "amount_m": null,
-      "date": "2026-06-09",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONW5NRlJaUmlwZ1NTcXMtQUJBclllQzlRdUY1NEVoVHIwU3NXRk9GODdPNk9zV2pkajd5eE56d3FMZ0RZU2g1U0VwTXZHN2NLQllqZmNNWVJFQ1c1aU51bS1BM3ZtTjRhd2l1WnN3ejl0aVJuQjQtNEJZMktGa1I4QVhQQjE1Z2pxbDAtRlViZWhiSTJFV1J4QnVRRTk3VDM4cE50Q2Ztb9IBrAFBVV95cUxQU2ZHMWxBQXhtc0VpdXEwQkd3cDZqWWlFWEgzcERqRzhHcmZUb0tRV1A5NnAtLTF0aDEzT0dubEV6LVlJYnR1ZmU1WFJvUi1vcmhDVGVfVFV5MjNOdnRYMWpxd0pXcWd0d0kxdTZ0aExqVTRBTmYwYXF0WmQ1akUtMHhEaDdCMkhtMk1LeFdwUFZHSU5zQTZJX3R4ZW1QT3JrcUhfdkZvczBHakFQ?oc=5",
-      "investors": [
-        "VMG Partners"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
       "company": "EDGE Markets",
       "amount_m": 29,
       "date": "2026-06-08",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYTRFa1NJQWVEWS1GYnMyV2tuUWd6SFRtMWZSSFkyVG1FQVM3MXhkUEdYc3dzQVJpMkNYLUxNQ1Vzajd1WE9tb3JQd0lBZUh4QThBWmd3MmlIVWsyT2o5aU1ldF9LN29iYzhnWWxQUGRQcktidF9zdElNYWhTUVpnelN1Um9CcGpvU3IwT20tNjk2N2U4OC02RW5JVUF2V3ZSVUdLNjVDMXU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWl5U2xCbFpMN2x2OHQydjRwVkh0aHNCMHRGQTAtY0tiM3NGRDlwV2JuSnlWa1B3NEFiX1NYd296eE4yS2ZkOWFFcU00dXpNNUF4eFFzNHFxZXNKQko2ZzJzSmhvN3FUM3dUei1IS1RfeFBCcXZ1cWVWdDF3eDBseU11el9VZWw1MDFnQS1UOHNuMTNrMElHTTMxVGxZV2pwVnFnZEx0em1JbjNucmJMNVlqM2tzQk0?oc=5",
       "investors": [
         "Bullpen Capital"
       ],
@@ -1817,7 +1670,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 86,
+      "count": 78,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1829,7 +1682,7 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 13,
+      "count": 12,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -1853,7 +1706,7 @@
     },
     {
       "theme": "Physical AI & robotics",
-      "count": 9,
+      "count": 8,
       "examples": [
         "Forgepoint",
         "Evos",
@@ -1861,18 +1714,6 @@
         "Monumental",
         "Nous Research",
         "Dexterous Robotics Benchmark DexVerse"
-      ]
-    },
-    {
-      "theme": "Crypto & digital assets",
-      "count": 8,
-      "examples": [
-        "KorProtocol",
-        "Ornn",
-        "Allium",
-        "Social Crypto App Fomo",
-        "Telepatia",
-        "Digital Asset"
       ]
     },
     {
@@ -1885,6 +1726,18 @@
         "Float",
         "Fomo",
         "Crypto trading app Fomo"
+      ]
+    },
+    {
+      "theme": "Crypto & digital assets",
+      "count": 6,
+      "examples": [
+        "KorProtocol",
+        "Ornn",
+        "Allium",
+        "Social Crypto App Fomo",
+        "Telepatia",
+        "Morpho"
       ]
     },
     {
@@ -1919,16 +1772,6 @@
       ]
     },
     {
-      "theme": "Energy & climate",
-      "count": 4,
-      "examples": [
-        "Axle Energy",
-        "Vergennes battery project",
-        "SolarSquare",
-        "Endurance Energy"
-      ]
-    },
-    {
       "theme": "AI compute & models",
       "count": 3,
       "examples": [
@@ -1944,6 +1787,15 @@
         "Scanntech Brasil",
         "reebuild.",
         "Agave"
+      ]
+    },
+    {
+      "theme": "Energy & climate",
+      "count": 3,
+      "examples": [
+        "Axle Energy",
+        "Vergennes battery project",
+        "SolarSquare"
       ]
     },
     {
@@ -2016,8 +1868,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 86,
-      "cap_m": 5603,
+      "count": 78,
+      "cap_m": 5216,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -2030,8 +1882,8 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 13,
-      "cap_m": 445,
+      "count": 12,
+      "cap_m": 320,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -2058,7 +1910,7 @@
     },
     {
       "theme": "Physical AI & robotics",
-      "count": 9,
+      "count": 8,
       "cap_m": 188,
       "examples": [
         "Forgepoint",
@@ -2067,20 +1919,6 @@
         "Monumental",
         "Nous Research",
         "Dexterous Robotics Benchmark DexVerse"
-      ],
-      "top_stage": "Venture"
-    },
-    {
-      "theme": "Crypto & digital assets",
-      "count": 8,
-      "cap_m": 1074,
-      "examples": [
-        "KorProtocol",
-        "Ornn",
-        "Allium",
-        "Social Crypto App Fomo",
-        "Telepatia",
-        "Digital Asset"
       ],
       "top_stage": "Venture"
     },
@@ -2097,6 +1935,20 @@
         "Crypto trading app Fomo"
       ],
       "top_stage": "Series B"
+    },
+    {
+      "theme": "Crypto & digital assets",
+      "count": 6,
+      "cap_m": 364,
+      "examples": [
+        "KorProtocol",
+        "Ornn",
+        "Allium",
+        "Social Crypto App Fomo",
+        "Telepatia",
+        "Morpho"
+      ],
+      "top_stage": "Series A"
     },
     {
       "theme": "Financial back-office & compliance AI",
@@ -2136,18 +1988,6 @@
       "top_stage": "Series D"
     },
     {
-      "theme": "Energy & climate",
-      "count": 4,
-      "cap_m": 132,
-      "examples": [
-        "Axle Energy",
-        "Vergennes battery project",
-        "SolarSquare",
-        "Endurance Energy"
-      ],
-      "top_stage": "Series A"
-    },
-    {
       "theme": "AI compute & models",
       "count": 3,
       "cap_m": 434,
@@ -2168,6 +2008,17 @@
         "Agave"
       ],
       "top_stage": "Series F"
+    },
+    {
+      "theme": "Energy & climate",
+      "count": 3,
+      "cap_m": 78,
+      "examples": [
+        "Axle Energy",
+        "Vergennes battery project",
+        "SolarSquare"
+      ],
+      "top_stage": "Venture"
     }
   ],
   "investor_signal": [
@@ -2229,22 +2080,6 @@
           "date": "2026-06-23",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUWM0akdEUTlUYW5SSU9VZmM3RFRtRThFZmxla3NMeEZpcTgtempwZ3A5X0lIa1p0WFRXTXJQM3Y3TGhOekMyT3h4aTZKQTRZb3VGaWZCaklXRGZJUlhUaFdpX1IwMFFtNEkydU1sdGVLNjhPOXZDZkFsLWgzVkdjeEVONjMyR2FxZk5OYkhaVkdfZDh5WXFlWWJiODVHM19wVVNER09kWmhuT2xFVVJ2LVJVcUFOZlNEVDQtT0FVMzdveG9pTXJYOXFwUFgwdF9vbVZpWHVZNUt0UWZXa3JUdV8xTF9JNDhx?oc=5",
           "theme": "Applied / horizontal AI"
-        },
-        {
-          "company": "Digital Asset",
-          "stage": "Venture",
-          "amount_m": 355,
-          "date": "2026-06-12",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0RjTkJqUW0xaGdPS2dGSnpFWDh3RXEyOGNfbXJRNmVLS2pwYUZUbVpOMGhnRVlxZWFrVzJ5dVhGT2RUa0RuYzVISzVuU1c0eGpVSk52MXBCMEpZa0pkdmEteHBQbVFrUlZxN2pfV2FjSmdtSDlmZnJmQ2dsLVRtcEtpcnhJSC1KTXlVcFVDNWc?oc=5",
-          "theme": "Crypto & digital assets"
-        },
-        {
-          "company": "Canton developer Digital Asset",
-          "stage": "Venture",
-          "amount_m": 355,
-          "date": "2026-06-11",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGp4NVRPbTBJY1VrTXNyVjd4RTJWX2tLZ2ZfT3ktLU1PbzRId2xITFBJY1lfQ090Q1B2ME9kdFhDeWdUNklpdUstOVduNF9ScDR4VFJwTGVid2oybEdtYmRQVFA1N2laeEZoVlY1QWhNdGFieTNYcnJYd09ybTVxWHUyZGd2TnVOdFZQdWhReWVCeE1VTDZ1QUtxcFdleE1hWmtCOGZXUnZTRk9J?oc=5",
-          "theme": "Crypto & digital assets"
         }
       ],
       "early": 5
@@ -2575,7 +2410,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-17",
+    "since": "2026-11-19",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2586,11 +2421,6 @@
         "name": "Applied AI agents",
         "delta": 0,
         "now": 10
-      },
-      {
-        "name": "Physical AI & robotics",
-        "delta": 0,
-        "now": 9
       },
       {
         "name": "Financial back-office & compliance AI",
@@ -2638,7 +2468,7 @@
         "now": 1
       },
       {
-        "name": "Crypto & digital assets",
+        "name": "Physical AI & robotics",
         "delta": -1,
         "now": 8
       },
@@ -2668,19 +2498,24 @@
         "now": 4
       },
       {
+        "name": "Crypto & digital assets",
+        "delta": -3,
+        "now": 6
+      },
+      {
         "name": "Healthcare & bio AI",
-        "delta": -5,
-        "now": 13
+        "delta": -6,
+        "now": 12
       },
       {
         "name": "Energy & climate",
-        "delta": -5,
-        "now": 4
+        "delta": -6,
+        "now": 3
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -17,
-        "now": 86
+        "delta": -25,
+        "now": 78
       }
     ]
   }
