@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-10",
-  "count": 154,
+  "generated": "2026-12-11",
+  "count": 153,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 154,
-    "early_raises": 68,
-    "total_cap_m": 9796,
-    "early_cap_m": 2064,
+    "total_raises": 153,
+    "early_raises": 67,
+    "total_cap_m": 9790,
+    "early_cap_m": 2058,
     "stage_counts": {
-      "Pre-seed": 2,
+      "Pre-seed": 1,
       "Seed": 37,
       "Series A": 29,
       "Series B": 23,
@@ -1588,17 +1588,6 @@
       "stage": "Series B"
     },
     {
-      "company": "MNX",
-      "amount_m": 6,
-      "date": "2026-06-13",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYU9kZ1l4dXVXNWVHZUp5UVNHMXVYUHZsUjlBQVIxTkl2c1FwdkVleDg1b2tlcEFEall1OFhQUDRvQkE4UlE0Mzdha2tMZUZ5MkpBdlZRdUtWaFE5QU1iSDQ3MjJNWEJtVHQ5ZTVRWFlOZ2RSY29uLWFkanh4TjQ4X2ZIWUVCYlc2RmFDMVpLVW16TXdDSmh1Sk5MSzRlZ0ZEd0VqY1oyZTB1QXhhY01zbnktdm95TXFpck1aMUw2TWpMYjNOLVE?oc=5",
-      "investors": [
-        "North Island Ventures"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Pre-seed"
-    },
-    {
       "company": "ChatSee.ai",
       "amount_m": 6,
       "date": "2026-06-12",
@@ -1670,7 +1659,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 78,
+      "count": 77,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1868,8 +1857,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 78,
-      "cap_m": 5216,
+      "count": 77,
+      "cap_m": 5210,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -2410,7 +2399,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-19",
+    "since": "2026-11-20",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2514,8 +2503,8 @@
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -25,
-        "now": 78
+        "delta": -26,
+        "now": 77
       }
     ]
   }
