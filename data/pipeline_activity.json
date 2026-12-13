@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "companies": [
     {
       "name": "Salient",
@@ -63,6 +63,13 @@
       "slug": "netbox-labs",
       "updates": [
         {
+          "date": "2026-12-12",
+          "category": "Blog",
+          "title": "NSPM-19: You Can’t Secure What You Can’t See. NetBox Labs Is Here to Help.",
+          "link": "https://netboxlabs.com/blog/nspm-19/",
+          "source": "Blog"
+        },
+        {
           "date": "2026-12-09",
           "category": "Blog",
           "title": "NetBox Custom Objects: Skip the Plugin, Keep the Power",
@@ -123,13 +130,6 @@
           "category": "Blog",
           "title": "NetBox Analytics: Get Insight from Your System of Record without Manual Effort",
           "link": "https://netboxlabs.com/blog/netbox-analytics-ga/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-11-17",
-          "category": "Blog",
-          "title": "NetBox Designs: Create an Infrastructure Design Once and Reuse It Repeatedly",
-          "link": "https://netboxlabs.com/blog/netbox-designs-ga/",
           "source": "Blog"
         }
       ],

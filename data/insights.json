@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-12",
-  "count": 153,
+  "generated": "2026-12-13",
+  "count": 150,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 153,
+    "total_raises": 150,
     "early_raises": 67,
-    "total_cap_m": 9790,
+    "total_cap_m": 9455,
     "early_cap_m": 2058,
     "stage_counts": {
       "Pre-seed": 1,
       "Seed": 37,
       "Series A": 29,
-      "Series B": 23,
+      "Series B": 22,
       "Series C": 5,
       "Series D": 3,
-      "Venture": 49
+      "Venture": 47
     }
   },
   "raises": [
@@ -1577,28 +1577,6 @@
       "stage": "Venture"
     },
     {
-      "company": "Sarvam",
-      "amount_m": 300,
-      "date": "2026-06-15",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yNHVwdUQwMWl6Sk9rRmVrM2ZkWWtTdkR1ckdzNE1QQm10bDJNcGZMT1BKUnBVR292QnJiTzRjWTV5SU8ybGpOUW0ybkN3NUpRUm5v?oc=5",
-      "investors": [
-        "Bessemer"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series B"
-    },
-    {
-      "company": "ChatSee.ai",
-      "amount_m": 6,
-      "date": "2026-06-12",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCNWtMOTFSbW84OXdNZlJJME9XWjZHMFJmVUlicVlXSk0xazQzUEpWel9jNU01QWFzUjZtR1IxVVloMlZDLTFUVW5GT3h1cEptV3FJLXdvaG5CbE9DNzA1SmIwcjBSNGpSVDRUalJwb09FZnFCck5ZUWd3?oc=5",
-      "investors": [
-        "True Ventures"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
       "company": "Morpho",
       "amount_m": 175,
       "date": "2026-06-09",
@@ -1620,17 +1598,6 @@
       ],
       "theme": "Legal AI",
       "stage": "Series A"
-    },
-    {
-      "company": "EDGE Markets",
-      "amount_m": 29,
-      "date": "2026-06-08",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWl5U2xCbFpMN2x2OHQydjRwVkh0aHNCMHRGQTAtY0tiM3NGRDlwV2JuSnlWa1B3NEFiX1NYd296eE4yS2ZkOWFFcU00dXpNNUF4eFFzNHFxZXNKQko2ZzJzSmhvN3FUM3dUei1IS1RfeFBCcXZ1cWVWdDF3eDBseU11el9VZWw1MDFnQS1UOHNuMTNrMElHTTMxVGxZV2pwVnFnZEx0em1JbjNucmJMNVlqM2tzQk0?oc=5",
-      "investors": [
-        "Bullpen Capital"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
     },
     {
       "company": "Generalist AI",
@@ -1659,7 +1626,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 77,
+      "count": 74,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1857,8 +1824,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 77,
-      "cap_m": 5210,
+      "count": 74,
+      "cap_m": 4875,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -2305,14 +2272,6 @@
           "date": "2026-06-19",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2dlX2xwbUdWVDNuN0t1Qk5zSWlKS0luWmxtRTVQZVQtWDcyVnl3VWxXeWVZRkJLNi1WLVF0cFV1aDFJLXRqQ1JicWp2dkZPcWwyel9sc3ZYSkkweER2OHdyUldaS0ZwV2tWZGFnd1dIdVVoQWhUeENtZEZYemI0NUJIMHZMa2h3RmRFVDAyeUE3Wmo2dzh3c0ZGaGd2c09ob1JBcUdnU2lndEtB?oc=5",
           "theme": "Healthcare & bio AI"
-        },
-        {
-          "company": "Sarvam",
-          "stage": "Series B",
-          "amount_m": 300,
-          "date": "2026-06-15",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yNHVwdUQwMWl6Sk9rRmVrM2ZkWWtTdkR1ckdzNE1QQm10bDJNcGZMT1BKUnBVR292QnJiTzRjWTV5SU8ybGpOUW0ybkN3NUpRUm5v?oc=5",
-          "theme": "Applied / horizontal AI"
         }
       ],
       "early": 0
@@ -2399,7 +2358,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-21",
+    "since": "2026-11-22",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2503,8 +2462,8 @@
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -26,
-        "now": 77
+        "delta": -29,
+        "now": 74
       }
     ]
   }
