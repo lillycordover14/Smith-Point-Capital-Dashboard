@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-13",
-  "count": 150,
+  "generated": "2026-12-14",
+  "count": 146,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 150,
+    "total_raises": 146,
     "early_raises": 67,
-    "total_cap_m": 9455,
+    "total_cap_m": 9352,
     "early_cap_m": 2058,
     "stage_counts": {
       "Pre-seed": 1,
       "Seed": 37,
       "Series A": 29,
       "Series B": 22,
-      "Series C": 5,
+      "Series C": 4,
       "Series D": 3,
-      "Venture": 47
+      "Venture": 44
     }
   },
   "raises": [
@@ -1531,52 +1531,6 @@
       "stage": "Seed"
     },
     {
-      "company": "SolarSquare",
-      "amount_m": 53,
-      "date": "2026-06-16",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY0JNcXZQWW9VVHNCRl82VzJDcWptOHZqSmN0eG9ETFd6SV82VThaTmpXT0IzOU9kVTVBODZjcGNkSUt1bnQzTDB4c2JoZi1xeURwS3RFWU9GcU92Y3g4R0tEWGZZTUpIaXpXX2NXWV81dV9kX0VtNTlqMmZlTVVxZzhFdnJUQQ?oc=5",
-      "investors": [
-        "B Capital Group",
-        "B Capital to Build India"
-      ],
-      "theme": "Energy & climate",
-      "stage": "Venture"
-    },
-    {
-      "company": "Bland",
-      "amount_m": 50,
-      "date": "2026-06-16",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HYkJLZ3JsWXNLbmx0U2NsbEJZU3p6TUFqdHVvdWpXQkJYWmdwVzlZT3ZVYk9VMFZHTlVOTkVFMXBPazg5WGpEM0EybzRHYl9QZjhxLTBudEZQd0ROYWlVY0toaDltZ3REVThiNmF3b1IybkVvclZPQzgwdk1pQQ?oc=5",
-      "investors": [
-        "Scale Venture Partners",
-        "Tribeca Venture Partners"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series C"
-    },
-    {
-      "company": "Watch",
-      "amount_m": null,
-      "date": "2026-06-16",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekVKSWtId3E4Z3FFcmh2TGhPdVBLUFNSeHh3bHgwQjBxWUhSZ2lTSXU5amRMalNoYkFIX0kzY1dfMG1GNWE5dHZWRjkwbnR0emZsdWkxT25YMWFYd0IxT1NyVnFBOXdMWnhXLWpFWHVGd1RWcnFqUTVhNVFSbDBIQWtIRENHSzZkVHRTX1U0MWtXUDQxTElybGxDZWlpdXdERUQybmF5OA?oc=5",
-      "investors": [
-        "Benchmark"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
-      "company": "BOJ",
-      "amount_m": null,
-      "date": "2026-06-16",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXZGcm5kTmZOSEZUQ213dWFOalIzaDV4bUlmSVM0bWhoeTZmb2RjdlhmMVEwTzBwcjR5Tl9md2N2b3NHSlc4THJpUWsxeU9QYkxUUFdzRkpacHp4VWZiX1ZqaDdyMkJYQ2lpaXFFci14Z2U1UGtrQmpPN05UZ3RqQk85dWJnekt6UUI0cmF4SHZOYWROZTVqTFhmNzdnbHlNUUt3c2lnZ0VpOUI5c0UwaHhSaw?oc=5",
-      "investors": [
-        "Benchmark"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
       "company": "Morpho",
       "amount_m": 175,
       "date": "2026-06-09",
@@ -1626,7 +1580,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 74,
+      "count": 71,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1746,15 +1700,6 @@
       ]
     },
     {
-      "theme": "Energy & climate",
-      "count": 3,
-      "examples": [
-        "Axle Energy",
-        "Vergennes battery project",
-        "SolarSquare"
-      ]
-    },
-    {
       "theme": "Sales & GTM AI",
       "count": 2,
       "examples": [
@@ -1776,6 +1721,14 @@
       "examples": [
         "Aatmunn",
         "Loops"
+      ]
+    },
+    {
+      "theme": "Energy & climate",
+      "count": 2,
+      "examples": [
+        "Axle Energy",
+        "Vergennes battery project"
       ]
     },
     {
@@ -1824,8 +1777,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 74,
-      "cap_m": 4875,
+      "count": 71,
+      "cap_m": 4825,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1966,15 +1919,14 @@
       "top_stage": "Series F"
     },
     {
-      "theme": "Energy & climate",
-      "count": 3,
-      "cap_m": 78,
+      "theme": "Sales & GTM AI",
+      "count": 2,
+      "cap_m": 14,
       "examples": [
-        "Axle Energy",
-        "Vergennes battery project",
-        "SolarSquare"
+        "Othello",
+        "Dapta"
       ],
-      "top_stage": "Venture"
+      "top_stage": "Seed"
     }
   ],
   "investor_signal": [
@@ -2180,22 +2132,6 @@
           "date": "2026-07-06",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1BWVEowY2tnTGM4ZTJIdlJ6RG4wYjZhdkZQYlVmR1dnM3hmWU8yMVl1QVBPQnVlV214MWNuNU1QeGNnbXlPZFRxZTNKZmttS0xxUnUyakdvSTZtY3BxYlF6ZXpFLUFnbVdPclBsOFVhVGJHeG1oZ0M1WmQ4bkxHTTB2bzNZNWRUbnRnRXJ1NA?oc=5",
           "theme": "Applied / horizontal AI"
-        },
-        {
-          "company": "Watch",
-          "stage": "Venture",
-          "amount_m": null,
-          "date": "2026-06-16",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekVKSWtId3E4Z3FFcmh2TGhPdVBLUFNSeHh3bHgwQjBxWUhSZ2lTSXU5amRMalNoYkFIX0kzY1dfMG1GNWE5dHZWRjkwbnR0emZsdWkxT25YMWFYd0IxT1NyVnFBOXdMWnhXLWpFWHVGd1RWcnFqUTVhNVFSbDBIQWtIRENHSzZkVHRTX1U0MWtXUDQxTElybGxDZWlpdXdERUQybmF5OA?oc=5",
-          "theme": "Applied / horizontal AI"
-        },
-        {
-          "company": "BOJ",
-          "stage": "Venture",
-          "amount_m": null,
-          "date": "2026-06-16",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXZGcm5kTmZOSEZUQ213dWFOalIzaDV4bUlmSVM0bWhoeTZmb2RjdlhmMVEwTzBwcjR5Tl9md2N2b3NHSlc4THJpUWsxeU9QYkxUUFdzRkpacHp4VWZiX1ZqaDdyMkJYQ2lpaXFFci14Z2U1UGtrQmpPN05UZ3RqQk85dWJnekt6UUI0cmF4SHZOYWROZTVqTFhmNzdnbHlNUUt3c2lnZ0VpOUI5c0UwaHhSaw?oc=5",
-          "theme": "Applied / horizontal AI"
         }
       ],
       "early": 0
@@ -2358,7 +2294,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-22",
+    "since": "2026-11-23",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2457,13 +2393,13 @@
       },
       {
         "name": "Energy & climate",
-        "delta": -6,
-        "now": 3
+        "delta": -7,
+        "now": 2
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -29,
-        "now": 74
+        "delta": -32,
+        "now": 71
       }
     ]
   }
