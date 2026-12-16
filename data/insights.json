@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-15",
-  "count": 144,
+  "generated": "2026-12-16",
+  "count": 140,
   "summary": "",
   "kpis": {
     "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 144,
-    "early_raises": 65,
-    "total_cap_m": 9281,
-    "early_cap_m": 1987,
+    "total_raises": 140,
+    "early_raises": 64,
+    "total_cap_m": 9089,
+    "early_cap_m": 1960,
     "stage_counts": {
       "Pre-seed": 1,
-      "Seed": 37,
+      "Seed": 36,
       "Series A": 27,
-      "Series B": 22,
-      "Series C": 4,
+      "Series B": 21,
+      "Series C": 3,
       "Series D": 3,
-      "Venture": 44
+      "Venture": 43
     }
   },
   "raises": [
@@ -1445,65 +1445,15 @@
       "stage": "Venture"
     },
     {
-      "company": "Gradial",
-      "amount_m": 65,
-      "date": "2026-06-18",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkFiZFRUcXk5blR3Vm5VMXd6aGtwQTU2aXZRTnpnVHBjV3U3OW1rQUlRMFpuQUdQQWkzU1pmVXZqSTk4bk5aVFZqMDJFUUtOUGJfZDdjcXk4c3FnUlUtRF9Bc1QzeGk3aEhySm9VV0phcHBKQ3B3RjVzN2xUNC1ZYQ?oc=5",
-      "investors": [
-        "Insight Partners"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series C"
-    },
-    {
       "company": "Vetic",
       "amount_m": 40,
       "date": "2026-06-18",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVhSUGY2ck90Q0tRaG5tbTZyNDU3V1JZSWtmZTR3Mm9FNldCYTZ4ckN0SnNBam43cVJDYl81LWRzcWJZRFJ0Tm5xdnl0eUhVaDNCeklpb3h6TzJ1d21QUkFuYlNidXFDVGNxMkZsSFdDdzBVUVVFQjhiaTJxQ2stZDFOY3FEcExoRUF3aklZUndoOGVNUS0w0gGXAUFVX3lxTE9NWFJQZjZyT3RDS1Fobm1tNnI0NTdXUllJa2ZlNHcyb0U2V0JhNnhyQ3RKc0FqbjdxUkNiXzUtZHNxYllEUnRObnF2eXR5SFVoM0J6SWlveHpPMnV3bVBSQW5iU2J1cUNUY3EyRmxIV0N3MFVRVUVCOGJpMnFDay1kMU5jcURwTGhFQXdqSVlSd2g4ZU1RLTA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2dlX2xwbUdWVDNuN0t1Qk5zSWlKS0luWmxtRTVQZVQtWDcyVnl3VWxXeWVZRkJLNi1WLVF0cFV1aDFJLXRqQ1JicWp2dkZPcWwyel9sc3ZYSkkweER2OHdyUldaS0ZwV2tWZGFnd1dIdVVoQWhUeENtZEZYemI0NUJIMHZMa2h3RmRFVDAyeUE3Wmo2dzh3c0ZGaGd2c09ob1JBcUdnU2lndEtB?oc=5",
       "investors": [
-        "Bessemer",
-        "Bessemer - Entrackr",
-        "Bessemer Venture Partners - BusinessLine",
-        "Bessemer Venture Partners - YourStory.com"
+        "Bessemer"
       ],
       "theme": "Healthcare & bio AI",
       "stage": "Venture"
-    },
-    {
-      "company": "Vergennes battery project",
-      "amount_m": null,
-      "date": "2026-06-18",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGJObGlKWDg1WUVUT0lRSHd6N0tKMV9jOVZqSWNHMVpnTHptazBiRWdwS1l1VmdDZmREMFRNNnEwYmVZekJ6bUpOdzlFMW55LThsM1hjWUx3QnVwVUhIdEdMcFZwWDRfVk95WE5MT0FQUFdBT01qYlZkdVhVdHJ3d1RHT3VtdHp1ZENj?oc=5",
-      "investors": [
-        "Battery"
-      ],
-      "theme": "Energy & climate",
-      "stage": "Venture"
-    },
-    {
-      "company": "Twenty",
-      "amount_m": 100,
-      "date": "2026-06-17",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWxjeENoWFphcmFYTzBrM0FQU2FhZUtZc1hDdGt6ZEg4VC0yYXNMdG9aSldIOWp1bXVSbHlzZE8wUENZbkJhQnFNSElDRzBLS0stOWpWOXlVOVlfc2RPT0U4dUcxS2tKLXdfaVdhcEZsbjBDTEowai1oMm5ocm1VX001elRqMmdyVmxhSEwwc21vcEFTbjhNQ0RRc1pDUk1YSGtiN3M0OWFBaGlnd2F2U3JmYWs3UdIBuwFBVV95cUxNcVBpYUVwUk5BSWdsUmtUSjRhbkswWEh6Rmx5eldvYWxTLWhQZFozaHFQZEhBaUN3R0l1WGY1UlZIbk5vS0xPNTJVU19MY0QzSGg2UXhqaXVYLWs5dVVsM1NNZGtUTGtpcDlCVFl3b0w5QklBLUtIS2ZBcFl4RWpsNV9nbXR1NlBxQ2szOXdmbXpLU21uOXFucVlqcGVCXzNhamJXSFpYM0VvX3h4VDNRS1E0Y3cwYWhkZmRz?oc=5",
-      "investors": [
-        "Accel"
-      ],
-      "theme": "Cybersecurity",
-      "stage": "Series B"
-    },
-    {
-      "company": "Pramaana Labs",
-      "amount_m": 27,
-      "date": "2026-06-17",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRUpXenotOTBwdkRQZ0VSZjBoM085OGNsWUpLU0o0Ymh4QzF3Q2Y0c3JVNnZaak9rUE9OQUJxMTl0Y1duUnBiS2dvbnBSME1tQVFUMEI0U3RyMGIxZ09HMjBNcHI5c1VRaVJKNFN0S2pxVUtELVh2QzRTaGEzd3B1T01xVXNnbnBGaTdYYnVZRTc0WmRxdVNmdEpobVA1NmJ3TUVlbWQzaXUyRWV5V3c2MDlkV3RsLXVTUVFuQ3dpYWt6V2dTRXpyb1pReWhtMUF0LWFBZkF3Wk43YjNZU3RjNU5sR2lPS25ERDBtdE9YYXBPNFZQVURQcGZiZlpoNGtnb2RfWnllTkg?oc=5",
-      "investors": [
-        "Accel",
-        "Khosla Ventures",
-        "Khosla Ventures - DealStreetAsia",
-        "Khosla Ventures - YourStory.com"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Seed"
     },
     {
       "company": "Morpho",
@@ -1555,7 +1505,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 70,
+      "count": 68,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1636,16 +1586,6 @@
       ]
     },
     {
-      "theme": "Cybersecurity",
-      "count": 4,
-      "examples": [
-        "Augur",
-        "Reach Security",
-        "Azul",
-        "Twenty"
-      ]
-    },
-    {
       "theme": "Agent-native infra",
       "count": 4,
       "examples": [
@@ -1662,6 +1602,15 @@
         "Minicor",
         "Oratomic",
         "Prime Intellect"
+      ]
+    },
+    {
+      "theme": "Cybersecurity",
+      "count": 3,
+      "examples": [
+        "Augur",
+        "Reach Security",
+        "Azul"
       ]
     },
     {
@@ -1698,14 +1647,6 @@
       ]
     },
     {
-      "theme": "Energy & climate",
-      "count": 2,
-      "examples": [
-        "Axle Energy",
-        "Vergennes battery project"
-      ]
-    },
-    {
       "theme": "HR & workforce",
       "count": 1,
       "examples": [
@@ -1734,6 +1675,13 @@
       ]
     },
     {
+      "theme": "Energy & climate",
+      "count": 1,
+      "examples": [
+        "Axle Energy"
+      ]
+    },
+    {
       "theme": "Defense & national security",
       "count": 1,
       "examples": [
@@ -1751,8 +1699,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 70,
-      "cap_m": 4787,
+      "count": 68,
+      "cap_m": 4695,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1846,18 +1794,6 @@
       "top_stage": "Venture"
     },
     {
-      "theme": "Cybersecurity",
-      "count": 4,
-      "cap_m": 150,
-      "examples": [
-        "Augur",
-        "Reach Security",
-        "Azul",
-        "Twenty"
-      ],
-      "top_stage": "Series B"
-    },
-    {
       "theme": "Agent-native infra",
       "count": 4,
       "cap_m": 331,
@@ -1879,6 +1815,17 @@
         "Prime Intellect"
       ],
       "top_stage": "Series A"
+    },
+    {
+      "theme": "Cybersecurity",
+      "count": 3,
+      "cap_m": 50,
+      "examples": [
+        "Augur",
+        "Reach Security",
+        "Azul"
+      ],
+      "top_stage": "Seed"
     },
     {
       "theme": "Vertical SaaS",
@@ -1991,22 +1938,6 @@
           "date": "2026-07-07",
           "link": "https://www.accel.com/news/portfolio",
           "theme": "Applied / horizontal AI"
-        },
-        {
-          "company": "Pramaana Labs",
-          "stage": "Venture",
-          "amount_m": 27,
-          "date": "2026-06-18",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRUpXenotOTBwdkRQZ0VSZjBoM085OGNsWUpLU0o0Ymh4QzF3Q2Y0c3JVNnZaak9rUE9OQUJxMTl0Y1duUnBiS2dvbnBSME1tQVFUMEI0U3RyMGIxZ09HMjBNcHI5c1VRaVJKNFN0S2pxVUtELVh2QzRTaGEzd3B1T01xVXNnbnBGaTdYYnVZRTc0WmRxdVNmdEpobVA1NmJ3TUVlbWQzaXUyRWV5V3c2MDlkV3RsLXVTUVFuQ3dpYWt6V2dTRXpyb1pReWhtMUF0LWFBZkF3Wk43YjNZU3RjNU5sR2lPS25ERDBtdE9YYXBPNFZQVURQcGZiZlpoNGtnb2RfWnllTkg?oc=5",
-          "theme": "Applied / horizontal AI"
-        },
-        {
-          "company": "Twenty",
-          "stage": "Series B",
-          "amount_m": 100,
-          "date": "2026-06-18",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWxjeENoWFphcmFYTzBrM0FQU2FhZUtZc1hDdGt6ZEg4VC0yYXNMdG9aSldIOWp1bXVSbHlzZE8wUENZbkJhQnFNSElDRzBLS0stOWpWOXlVOVlfc2RPT0U4dUcxS2tKLXdfaVdhcEZsbjBDTEowai1oMm5ocm1VX001elRqMmdyVmxhSEwwc21vcEFTbjhNQ0RRc1pDUk1YSGtiN3M0OWFBaGlnd2F2U3JmYWs3UdIBuwFBVV95cUxNcVBpYUVwUk5BSWdsUmtUSjRhbkswWEh6Rmx5eldvYWxTLWhQZFozaHFQZEhBaUN3R0l1WGY1UlZIbk5vS0xPNTJVU19MY0QzSGg2UXhqaXVYLWs5dVVsM1NNZGtUTGtpcDlCVFl3b0w5QklBLUtIS2ZBcFl4RWpsNV9nbXR1NlBxQ2szOXdmbXpLU21uOXFucVlqcGVCXzNhamJXSFpYM0VvX3h4VDNRS1E0Y3cwYWhkZmRz?oc=5",
-          "theme": "Cybersecurity"
         }
       ],
       "early": 1
@@ -2179,14 +2110,6 @@
           "date": "2026-06-25",
           "link": "https://www.battery.com/blog/the-75-year-old-payroll-problem-and-our-investment-in-warp/",
           "theme": "HR & workforce"
-        },
-        {
-          "company": "Vergennes battery project",
-          "stage": "Venture",
-          "amount_m": null,
-          "date": "2026-06-18",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGJObGlKWDg1WUVUT0lRSHd6N0tKMV9jOVZqSWNHMVpnTHptazBiRWdwS1l1VmdDZmREMFRNNnEwYmVZekJ6bUpOdzlFMW55LThsM1hjWUx3QnVwVUhIdEdMcFZwWDRfVk95WE5MT0FQUFdBT01qYlZkdVhVdHJ3d1RHT3VtdHp1ZENj?oc=5",
-          "theme": "Energy & climate"
         }
       ],
       "early": 0
@@ -2201,20 +2124,6 @@
           "date": "2026-06-24",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHFBZkpGREh2N3hscnoyeWZPRFFLZGJaLUw4VVBQMWxWMnBBOXBYNlE2SEFIZVhtaDVYRHJKMGI2My0xTUg0T1FMYzBxb0ZpX0pSQ3c2U0xBdW5yMkpHc3hCcFBudVd1T3lhTjd0UUlYZlo1RXRHVWY0TFhCdHpxcnRxUDh5dFM5ZWQ1MUJMeTJuUDFoY3FBOERIb0poUERNVFNkdlBMMkh3Zw?oc=5",
           "theme": "Healthcare & bio AI"
-        }
-      ],
-      "early": 0
-    },
-    {
-      "fund": "Insight",
-      "picks": [
-        {
-          "company": "Gradial",
-          "stage": "Series C",
-          "amount_m": 65,
-          "date": "2026-06-18",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkFiZFRUcXk5blR3Vm5VMXd6aGtwQTU2aXZRTnpnVHBjV3U3OW1rQUlRMFpuQUdQQWkzU1pmVXZqSTk4bk5aVFZqMDJFUUtOUGJfZDdjcXk4c3FnUlUtRF9Bc1QzeGk3aEhySm9VV0phcHBKQ3B3RjVzN2xUNC1ZYQ?oc=5",
-          "theme": "Applied / horizontal AI"
         }
       ],
       "early": 0
@@ -2251,7 +2160,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-24",
+    "since": "2026-11-25",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2335,8 +2244,8 @@
       },
       {
         "name": "Cybersecurity",
-        "delta": -2,
-        "now": 4
+        "delta": -3,
+        "now": 3
       },
       {
         "name": "Crypto & digital assets",
@@ -2350,13 +2259,13 @@
       },
       {
         "name": "Energy & climate",
-        "delta": -7,
-        "now": 2
+        "delta": -8,
+        "now": 1
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -33,
-        "now": 70
+        "delta": -35,
+        "now": 68
       }
     ]
   }
