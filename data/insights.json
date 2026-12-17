@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16",
-  "count": 140,
+  "generated": "2026-12-17",
+  "count": 138,
   "summary": "",
   "kpis": {
-    "strongest_theme": "Healthcare & bio AI",
-    "total_raises": 140,
+    "strongest_theme": "Applied AI agents",
+    "total_raises": 138,
     "early_raises": 64,
-    "total_cap_m": 9089,
+    "total_cap_m": 9040,
     "early_cap_m": 1960,
     "stage_counts": {
       "Pre-seed": 1,
@@ -15,7 +15,7 @@
       "Series B": 21,
       "Series C": 3,
       "Series D": 3,
-      "Venture": 43
+      "Venture": 41
     }
   },
   "raises": [
@@ -1434,28 +1434,6 @@
       "stage": "Venture"
     },
     {
-      "company": "Portal Biotechnologies",
-      "amount_m": 9,
-      "date": "2026-06-19",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjN0Q3BNeHZvMDEtb1ZyZml3OHhjc3Racm1aODNwcW00Z0FFb2ZhekpONGVUR2tWU1RKNTNrd2M2N043NXI5RS1vaUpNVTNnM0JuQmwxU0sycEdFZnNKWnRDRkNLREo2WE9jUjlNMzEwbFA0eHJ4Mlg5cjh3MXRELW53M2p5NDA?oc=5",
-      "investors": [
-        "IA Ventures"
-      ],
-      "theme": "Healthcare & bio AI",
-      "stage": "Venture"
-    },
-    {
-      "company": "Vetic",
-      "amount_m": 40,
-      "date": "2026-06-18",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2dlX2xwbUdWVDNuN0t1Qk5zSWlKS0luWmxtRTVQZVQtWDcyVnl3VWxXeWVZRkJLNi1WLVF0cFV1aDFJLXRqQ1JicWp2dkZPcWwyel9sc3ZYSkkweER2OHdyUldaS0ZwV2tWZGFnd1dIdVVoQWhUeENtZEZYemI0NUJIMHZMa2h3RmRFVDAyeUE3Wmo2dzh3c0ZGaGd2c09ob1JBcUdnU2lndEtB?oc=5",
-      "investors": [
-        "Bessemer"
-      ],
-      "theme": "Healthcare & bio AI",
-      "stage": "Venture"
-    },
-    {
       "company": "Morpho",
       "amount_m": 175,
       "date": "2026-06-09",
@@ -1516,18 +1494,6 @@
       ]
     },
     {
-      "theme": "Healthcare & bio AI",
-      "count": 12,
-      "examples": [
-        "Confido Health",
-        "Cori Clinical",
-        "Corner Health",
-        "xCures",
-        "Healome Therapeutics",
-        "Hera"
-      ]
-    },
-    {
       "theme": "Applied AI agents",
       "count": 10,
       "examples": [
@@ -1537,6 +1503,18 @@
         "TestMu AI",
         "Vesta",
         "fore ai"
+      ]
+    },
+    {
+      "theme": "Healthcare & bio AI",
+      "count": 10,
+      "examples": [
+        "Confido Health",
+        "Cori Clinical",
+        "Corner Health",
+        "xCures",
+        "Healome Therapeutics",
+        "Hera"
       ]
     },
     {
@@ -1712,20 +1690,6 @@
       "top_stage": "Venture"
     },
     {
-      "theme": "Healthcare & bio AI",
-      "count": 12,
-      "cap_m": 320,
-      "examples": [
-        "Confido Health",
-        "Cori Clinical",
-        "Corner Health",
-        "xCures",
-        "Healome Therapeutics",
-        "Hera"
-      ],
-      "top_stage": "Venture"
-    },
-    {
       "theme": "Applied AI agents",
       "count": 10,
       "cap_m": 265,
@@ -1738,6 +1702,20 @@
         "fore ai"
       ],
       "top_stage": "Seed"
+    },
+    {
+      "theme": "Healthcare & bio AI",
+      "count": 10,
+      "cap_m": 271,
+      "examples": [
+        "Confido Health",
+        "Cori Clinical",
+        "Corner Health",
+        "xCures",
+        "Healome Therapeutics",
+        "Hera"
+      ],
+      "top_stage": "Series A"
     },
     {
       "theme": "Physical AI & robotics",
@@ -2088,14 +2066,6 @@
           "date": "2026-06-23",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQam1ZWTE2TGF6aDlvV0tlLVlPN09jR1NCY2JmM25XM0ZaandGdmVWTTlhWmxCNnJ4Y3ctSVBTSElqdkhEU19XOVpnRkRTLTBUUGpoV2dvczBwellGaWlpa0dkZ0lQRjZObnBtOWZvZGc2OTJJd2FRNk15dzU0cXRCa2dOTjFXek9ROXBlR1ZCeDBROXpqaGc1bFNQcEU1RXJoTVF3Y0pqa0dxUdIBrwFBVV95cUxQSDBFWGNNSG13aFViNkc4bUg2YkFRV1dnb1JmRGc3TmNWZ1lTdHM5T2laSW82eDFYLThqdmZRclIxQ2NURnFWOE5IcGtQSURDSF9qemRRTXg1NDdveElWRmFyV25xam9ENDViaXZkc19aX01uUjVfRkNUdVVxMmwtQkpuZHY1RVc2eDlidGVMREpWd21FeENsTHpCbnlkY2FRU3AzaUpkTXBmZkR1X3pn?oc=5",
           "theme": "Applied / horizontal AI"
-        },
-        {
-          "company": "Vetic",
-          "stage": "Venture",
-          "amount_m": 40,
-          "date": "2026-06-19",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2dlX2xwbUdWVDNuN0t1Qk5zSWlKS0luWmxtRTVQZVQtWDcyVnl3VWxXeWVZRkJLNi1WLVF0cFV1aDFJLXRqQ1JicWp2dkZPcWwyel9sc3ZYSkkweER2OHdyUldaS0ZwV2tWZGFnd1dIdVVoQWhUeENtZEZYemI0NUJIMHZMa2h3RmRFVDAyeUE3Wmo2dzh3c0ZGaGd2c09ob1JBcUdnU2lndEtB?oc=5",
-          "theme": "Healthcare & bio AI"
         }
       ],
       "early": 0
@@ -2160,7 +2130,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-25",
+    "since": "2026-11-26",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2254,8 +2224,8 @@
       },
       {
         "name": "Healthcare & bio AI",
-        "delta": -6,
-        "now": 12
+        "delta": -8,
+        "now": 10
       },
       {
         "name": "Energy & climate",
