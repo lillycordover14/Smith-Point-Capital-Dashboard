@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "companies": [
     {
       "name": "Salient",
@@ -63,6 +63,34 @@
       "slug": "netbox-labs",
       "updates": [
         {
+          "date": "2026-12-17",
+          "category": "Blog",
+          "title": "AI Meets the System of Record: NetBox Labs Highlights from Cisco DevNet",
+          "link": "https://netboxlabs.com/blog/ai-meets-the-system-of-record-netbox-labs-highlights-from-cisco-devnet/",
+          "source": "Blog"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "Blog",
+          "title": "Build Your Own Orb Worker to Bring Any Data Source into NetBox",
+          "link": "https://netboxlabs.com/blog/build-your-own-orb-worker-to-bring-any-data-source-into-netbox/",
+          "source": "Blog"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "Blog",
+          "title": "Network Patching at Machine Speed: 7 Best Practices for Closing the Exposure Gap",
+          "link": "https://netboxlabs.com/blog/network-patching-best-practices/",
+          "source": "Blog"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "Blog",
+          "title": "How to Patch Network Infrastructure Without Causing Outages: 7 Steps for Automated Patching",
+          "link": "https://netboxlabs.com/blog/how-to-patch-network-infrastructure-without-causing-outages/",
+          "source": "Blog"
+        },
+        {
           "date": "2026-12-14",
           "category": "Blog",
           "title": "Network Resilience Starts with an Inventory: What NSPM-19 Means Beyond the Federal Government",
@@ -88,34 +116,6 @@
           "category": "Blog",
           "title": "NetBox Custom Objects: Skip the Plugin, Keep the Power",
           "link": "https://netboxlabs.com/blog/netbox-custom-objects-skip-the-plugin-keep-the-power/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-12-08",
-          "category": "Blog",
-          "title": "Planning the Post-Quantum Migration From NetBox",
-          "link": "https://netboxlabs.com/blog/post-quantum-migration-plan-ansible/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-12-07",
-          "category": "Blog",
-          "title": "Building a Cryptographic Inventory in NetBox",
-          "link": "https://netboxlabs.com/blog/building-a-cryptographic-inventory-in-netbox/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-12-04",
-          "category": "Blog",
-          "title": "Post-Quantum Migration Starts With an Inventory",
-          "link": "https://netboxlabs.com/blog/post-quantum-migration-cryptographic-inventory/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-12-03",
-          "category": "Blog",
-          "title": "Meet the NetBox Ansible Collection 4.0 for Ansible and Red Hat Ansible Automation Platform",
-          "link": "https://netboxlabs.com/blog/netbox-ansible-collection-4-0-public-preview/",
           "source": "Blog"
         }
       ],
@@ -150,7 +150,7 @@
         },
         {
           "date": "",
-          "title": "webinars. Browse dates, topics, and formats, and register to join live or on d",
+          "title": "itro AI suite Netbox Cloud Netbox Enterprise Pricing Solutions Governance Live State A",
           "link": "https://netboxlabs.com/events",
           "when": "upcoming",
           "source": "Events page"

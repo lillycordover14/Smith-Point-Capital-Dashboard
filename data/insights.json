@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17",
-  "count": 138,
+  "generated": "2026-12-18",
+  "count": 137,
   "summary": "",
   "kpis": {
     "strongest_theme": "Applied AI agents",
-    "total_raises": 138,
+    "total_raises": 137,
     "early_raises": 64,
     "total_cap_m": 9040,
     "early_cap_m": 1960,
@@ -15,7 +15,7 @@
       "Series B": 21,
       "Series C": 3,
       "Series D": 3,
-      "Venture": 41
+      "Venture": 40
     }
   },
   "raises": [
@@ -1423,17 +1423,6 @@
       "stage": "Series A"
     },
     {
-      "company": "Latest FanSided mock draft",
-      "amount_m": null,
-      "date": "2026-06-20",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWElqXzFHWnp4Tl8xV1Via3RxcGYyNFZBb214RTlTcUZ1VWs3UFdQT1FHNWgwX3ZkT2dvT2RGN2I0Um02RkhvYmRHUXRucXBLbEt5TGpoSnJLOEVzZGZjUWtwVm1jSW1sOGI4MUF6b2tDNHpCUnpGaDFnbllyOXdmdUhGNS1xbjB0UjZXalZsLXliYkI5blVmYXZCX19fS1pnWURTZDlYUQ?oc=5",
-      "investors": [
-        "First Round"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
       "company": "Morpho",
       "amount_m": 175,
       "date": "2026-06-09",
@@ -1483,7 +1472,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 68,
+      "count": 67,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1677,7 +1666,7 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 68,
+      "count": 67,
       "cap_m": 4695,
       "examples": [
         "duvo.ai",
@@ -2130,7 +2119,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-11-26",
+    "since": "2026-11-27",
     "tw": [
       {
         "name": "Agent-native infra",
@@ -2234,8 +2223,8 @@
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -35,
-        "now": 68
+        "delta": -36,
+        "now": 67
       }
     ]
   }
