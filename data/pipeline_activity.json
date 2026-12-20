@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "companies": [
     {
       "name": "Salient",
@@ -65,6 +65,20 @@
         {
           "date": "2026-12-18",
           "category": "Blog",
+          "title": "NetBox Cloud Product datasheet",
+          "link": "https://netboxlabs.com/blog/netbox-cloud-product-datasheet/",
+          "source": "Blog"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "Blog",
+          "title": "From Spreadsheets to a System of Record: How TensorWave Scales GPU Infrastructure with NetBox Cloud",
+          "link": "https://netboxlabs.com/blog/tensorwave-gpu-infrastructure-netbox-cloud/",
+          "source": "Blog"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "Blog",
           "title": "The 6 Most Popular Questions about NetBox Answered",
           "link": "https://netboxlabs.com/blog/the-6-most-popular-questions-about-netbox-answered/",
           "source": "Blog"
@@ -109,13 +123,6 @@
           "category": "Blog",
           "title": "How Arm Reduced Datacenter Onboarding Time by 92% with NetBox Cloud",
           "link": "https://netboxlabs.com/blog/how-arm-reduced-datacenter-onboarding-time-by-92-with-netbox-cloud/",
-          "source": "Blog"
-        },
-        {
-          "date": "2026-12-12",
-          "category": "Blog",
-          "title": "NSPM-19: You Can’t Secure What You Can’t See. NetBox Labs Is Here to Help.",
-          "link": "https://netboxlabs.com/blog/nspm-19/",
           "source": "Blog"
         }
       ],

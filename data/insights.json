@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-19",
-  "count": 137,
+  "generated": "2026-12-20",
+  "count": 131,
   "summary": "",
   "kpis": {
     "strongest_theme": "Applied AI agents",
-    "total_raises": 137,
-    "early_raises": 64,
-    "total_cap_m": 9040,
-    "early_cap_m": 1960,
+    "total_raises": 131,
+    "early_raises": 60,
+    "total_cap_m": 8773,
+    "early_cap_m": 1843,
     "stage_counts": {
       "Pre-seed": 1,
-      "Seed": 36,
-      "Series A": 27,
-      "Series B": 21,
+      "Seed": 35,
+      "Series A": 24,
+      "Series B": 20,
       "Series C": 3,
       "Series D": 3,
-      "Venture": 40
+      "Venture": 39
     }
   },
   "raises": [
@@ -1347,80 +1347,12 @@
       "company": "Fomo",
       "amount_m": 75,
       "date": "2026-06-22",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORE90cGhNN05vVHByU2dBc2lXZS1JOUxwaURDREJwbU9XRjV5d1JlTkRhLXZQY1IyOUxITWtEZmFabW9sVHlmOGRIWUhnb1M2WWluaC15RUVQR3hmSHVLbzltaml1Rm44WXMtRXp3ZV9BZzRnZ3dkZzIyTlAxZmdDS0JYaWxPYXZZSnR4SVhwaHhjOTVmSVJzLXRXZVdWVTVqQ1IyVDRfWG90SzU2Zk1Vek5ubGdmRU15NWc3MWtJcjRNYXhVeUhLQV81MnlaeHZmNFhuYlpSc0NITHRqSXByOS1uM1NBcFR1QlF2QkZBYmFRODY1ZnEw0gH8AUFVX3lxTE9rWUxDeTI3ZjdVY3BBcXBTeHZwX19aS280MHhYNVd6cFRwNV9XTDVDUGxmYnRhV0V4VzZJRDNTUTR4aFNyNmtoMHZZLXB0UWRIazIyRm5HTGZTSnd4QkZ5SkJoSnk4U01UbEc5LTBremFnWWs2SEZTLTFKOFpLTGlxandiRFJHTjlGSUVZbmZzVWFvRmdnZ2V0WXpPWlRpbUQySFBrU0xjbUJtWkxramhUeXpoOWhUYVB1eUNyempnUzJ6M0JQUlJKYU1UbWRDemRHYkZtSFJLNl9vaExFeVlucFVpeFRka09nSnBJSUJQY21PV3E0bFlnbmxlTA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeURReElYRDhLSnJLNU5OaFJZTXFIdlNES3ZkYUxZdjV4ejZ3bmFULVdSOVl6QkNvMGpReXJzMEFBYUk1UHUtbEE0Z05XTzJ4UGJkOXVPYno3V3RxTjdaYWRkTTJKTUxYRUJ4aGppTFRUMGVrMmxpczJmZURPRUxaVjR2WjFsTFlVZWVPNHQzTV9kRGs?oc=5",
       "investors": [
         "Union Square Ventures"
       ],
       "theme": "Fintech & payments",
       "stage": "Series B"
-    },
-    {
-      "company": "Social Crypto App Fomo",
-      "amount_m": 75,
-      "date": "2026-06-22",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DVTdvZWlrTE1kT1JFeDd2TlZCRmVkaVJjdDN2REdwQmJ6aW9wdG5yLUpoS0xmT3g1UGp5VWxweUZNMjJLeVRNQ21QblRLN0c0bEJ4WTNtYXI1MElWeDcyUzI2aFY0Zjl4eUN0MUdvSklHcEpjQ0xhRFFSeG1DMnM?oc=5",
-      "investors": [
-        "Index Ventures - Bitcoin Foundation",
-        "Union Square Ventures"
-      ],
-      "theme": "Crypto & digital assets",
-      "stage": "Venture"
-    },
-    {
-      "company": "Crypto trading app Fomo",
-      "amount_m": 75,
-      "date": "2026-06-22",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbWtEWm1HOVFfem14OFRkMzB3b3M1YVQ0bnJWN1JhQy01OXNnVDh6dXZlYnJhN2JXSVZ6Z3pNNXJ5NmhLVTdxOVM5Q0RuWlhfUE9RWDhoRHJadU9WREN4TG9ONGhqcE1Ma1NWLWlQXzZFMGhTcXVHLXp0bXl6VWlvNnhRMFVpVm0zOVNkQkJiSndBczRyYzhiWm9LN2NfeVROM3J0RGhDbTRlS1o0Wm5XQmE3TUVUdk56VDA3Tmc1WWJjeTJsRF92SU9pUlFFNVhwZmpGZG1wOA?oc=5",
-      "investors": [
-        "Union Square Ventures"
-      ],
-      "theme": "Fintech & payments",
-      "stage": "Series B"
-    },
-    {
-      "company": "Vedana Therapeutics",
-      "amount_m": 46,
-      "date": "2026-06-22",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHgyQTBOTFVLczlJQU84T2l0QU93akpYNnFadmdXQ0VHVGpSZl9NRUtURG5taHpxdUNhMmV6d0FzUFlReE91TmRiZVhMMWZNeGlDbXozUzB4MTN0MjVJN2lRQmdjYzdwSjRLaWhjbENGQ1hxTDlSdmhYb1llcDJ3c1pmQ0h3VXpXa1FyU3VKZlc?oc=5",
-      "investors": [
-        "Canaan Partners"
-      ],
-      "theme": "Healthcare & bio AI",
-      "stage": "Series A"
-    },
-    {
-      "company": "Prosper AI",
-      "amount_m": 30,
-      "date": "2026-06-22",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnFVX3NSQ2pSdjZTbmd6UHFmVURsaC1GWkVqUFJJWkU4eFNMUEtFa2hfd3cyVFVRRTM1aXRJdkZZMFZvU1hFaF9QVWNPNXctaVkyZFJOYThqRlEwWFFNdWF0Yzc1ZXAwRVJNMWdDeFp2b044UFRWV3FGdG9WLVNOYXJDOG4xanVZLUZWR0I0WQ?oc=5",
-      "investors": [
-        "a16z"
-      ],
-      "theme": "Applied AI agents",
-      "stage": "Series A"
-    },
-    {
-      "company": "Ploy",
-      "amount_m": 27,
-      "date": "2026-06-22",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEtab0h2c0J0UDBpM0dJeUdwcm54bnFhT3N6T2hnOU5PYWRyeU9uM1NJc2JUd0RjSUo5U0NDdFpVWkZPcUp5eWROLTFXOUN2T29oR1RYZUdnLThhOVpGNUlNbXN1ODBjMnltdkl3RHpBTHdQTFVVV1JKZmR4TzBxUUlIdWp3d1lPVVHSAY8BQVVfeXFMUHp5ODc2NHBLOEtlaTNfb3lGS29ZclZMUjQ3aEluOWVLcXhsSjAteS1jeUZaWXc3UzlTQ2RURjZRSEJ6WEZ0OEpKV1M1cjFmdU4xYk9QbE1SSmIwSXRlYnFTMG1WcWRmUUZERnJWSERib1UtQXo1aks2MnhZMVQ4dndIMDlsSEFFNUprWHc4SFE?oc=5",
-      "investors": [
-        "First Round",
-        "Y Combinator"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Seed"
-    },
-    {
-      "company": "Syntax Bio",
-      "amount_m": 14,
-      "date": "2026-06-22",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMDF1a3NzdVhzRS1CVVNRSTctRno5TkswWXdmTWFjMUg3bUd3MTJaZkZ5V3RjUjhwelJEa0FybVlRZHlSV3ZTTlR2UXljTUJZcnhKcFdISzBrSXBZSnZGVDdvbXpvTFBjWGtrX25EaUdCZ3FrYW80YUZyQ2RJZGxLNUhkSFMzMEk0ZFlqSUJoVjRLdUt5LVVEeFVXSmoxZ9IBowFBVV95cUxQbWMzdy1lUVF0TnBlc2JzZEFyellPclE2bHhiMXNzLXhDY2QwdmxEcGpWczlOVkk2MERpM3hkYkxSLWdPLTI4THBjVUpVemNORG1EN3dCdFVpaUJzRU51U3JSRFVqQ19KZnNVQW1PY0ZHYlplNkpzRE1EdkJoX3ZmWXdtYnpvV1F1SXRaTklTbUNQaGJYNWRhcWVBV2xJeC1ZTFRr?oc=5",
-      "investors": [
-        "DCVC Bio"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series A"
     },
     {
       "company": "Morpho",
@@ -1472,7 +1404,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 67,
+      "count": 65,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1484,7 +1416,7 @@
     },
     {
       "theme": "Applied AI agents",
-      "count": 10,
+      "count": 9,
       "examples": [
         "Zenzap",
         "Swamp Club",
@@ -1496,7 +1428,7 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 10,
+      "count": 9,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -1520,14 +1452,13 @@
     },
     {
       "theme": "Fintech & payments",
-      "count": 6,
+      "count": 5,
       "examples": [
         "Rivero",
         "Archa",
         "Ramp",
         "Float",
-        "Fomo",
-        "Crypto trading app Fomo"
+        "Fomo"
       ]
     },
     {
@@ -1542,17 +1473,6 @@
       ]
     },
     {
-      "theme": "Crypto & digital assets",
-      "count": 5,
-      "examples": [
-        "KorProtocol",
-        "Ornn",
-        "Allium",
-        "Social Crypto App Fomo",
-        "Morpho"
-      ]
-    },
-    {
       "theme": "Agent-native infra",
       "count": 4,
       "examples": [
@@ -1560,6 +1480,16 @@
         "Straiker",
         "Trase",
         "Rogo"
+      ]
+    },
+    {
+      "theme": "Crypto & digital assets",
+      "count": 4,
+      "examples": [
+        "KorProtocol",
+        "Ornn",
+        "Allium",
+        "Morpho"
       ]
     },
     {
@@ -1666,8 +1596,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 67,
-      "cap_m": 4695,
+      "count": 65,
+      "cap_m": 4654,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1680,8 +1610,8 @@
     },
     {
       "theme": "Applied AI agents",
-      "count": 10,
-      "cap_m": 265,
+      "count": 9,
+      "cap_m": 235,
       "examples": [
         "Zenzap",
         "Swamp Club",
@@ -1694,8 +1624,8 @@
     },
     {
       "theme": "Healthcare & bio AI",
-      "count": 10,
-      "cap_m": 271,
+      "count": 9,
+      "cap_m": 225,
       "examples": [
         "Confido Health",
         "Cori Clinical",
@@ -1704,7 +1634,7 @@
         "Healome Therapeutics",
         "Hera"
       ],
-      "top_stage": "Series A"
+      "top_stage": "Venture"
     },
     {
       "theme": "Physical AI & robotics",
@@ -1722,15 +1652,14 @@
     },
     {
       "theme": "Fintech & payments",
-      "count": 6,
-      "cap_m": 2096,
+      "count": 5,
+      "cap_m": 2021,
       "examples": [
         "Rivero",
         "Archa",
         "Ramp",
         "Float",
-        "Fomo",
-        "Crypto trading app Fomo"
+        "Fomo"
       ],
       "top_stage": "Series B"
     },
@@ -1748,19 +1677,6 @@
       "top_stage": "Seed"
     },
     {
-      "theme": "Crypto & digital assets",
-      "count": 5,
-      "cap_m": 331,
-      "examples": [
-        "KorProtocol",
-        "Ornn",
-        "Allium",
-        "Social Crypto App Fomo",
-        "Morpho"
-      ],
-      "top_stage": "Venture"
-    },
-    {
       "theme": "Agent-native infra",
       "count": 4,
       "cap_m": 331,
@@ -1771,6 +1687,18 @@
         "Rogo"
       ],
       "top_stage": "Series D"
+    },
+    {
+      "theme": "Crypto & digital assets",
+      "count": 4,
+      "cap_m": 256,
+      "examples": [
+        "KorProtocol",
+        "Ornn",
+        "Allium",
+        "Morpho"
+      ],
+      "top_stage": "Series A"
     },
     {
       "theme": "AI compute & models",
@@ -1837,14 +1765,6 @@
           "theme": "Applied / horizontal AI"
         },
         {
-          "company": "Prosper AI",
-          "stage": "Series A",
-          "amount_m": 30,
-          "date": "2026-06-22",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnFVX3NSQ2pSdjZTbmd6UHFmVURsaC1GWkVqUFJJWkU4eFNMUEtFa2hfd3cyVFVRRTM1aXRJdkZZMFZvU1hFaF9QVWNPNXctaVkyZFJOYThqRlEwWFFNdWF0Yzc1ZXAwRVJNMWdDeFp2b044UFRWV3FGdG9WLVNOYXJDOG4xanVZLUZWR0I0WQ?oc=5",
-          "theme": "Healthcare & bio AI"
-        },
-        {
           "company": "Morpho",
           "stage": "Venture",
           "amount_m": 175,
@@ -1861,7 +1781,7 @@
           "theme": "Applied / horizontal AI"
         }
       ],
-      "early": 3
+      "early": 2
     },
     {
       "fund": "Accel",
@@ -2091,14 +2011,6 @@
       "fund": "Y Combinator",
       "picks": [
         {
-          "company": "Ploy",
-          "stage": "Seed",
-          "amount_m": 27,
-          "date": "2026-06-22",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZGtSSVI1cVc4NElpMU04emRNNDVra2NscVpDYzV0d2wyV2g2UVMtTUxVV29nZW5wazdwaWhpTEY5NU1zalBCUFZzVk91dnJYN3JxNlZPeG16Q0I1N2VibndLdWx6N1pkWHI1SlVER1Q4a0hrN2Q4?oc=5",
-          "theme": "Applied / horizontal AI"
-        },
-        {
           "company": "Finto",
           "stage": "Venture",
           "amount_m": 3,
@@ -2115,21 +2027,16 @@
           "theme": "Applied / horizontal AI"
         }
       ],
-      "early": 1
+      "early": 0
     }
   ],
   "momentum": {
-    "since": "2026-11-28",
+    "since": "2026-11-29",
     "tw": [
       {
         "name": "Agent-native infra",
         "delta": 1,
         "now": 4
-      },
-      {
-        "name": "Applied AI agents",
-        "delta": 0,
-        "now": 10
       },
       {
         "name": "Financial back-office & compliance AI",
@@ -2177,14 +2084,14 @@
         "now": 1
       },
       {
+        "name": "Applied AI agents",
+        "delta": -1,
+        "now": 9
+      },
+      {
         "name": "Physical AI & robotics",
         "delta": -1,
         "now": 8
-      },
-      {
-        "name": "Fintech & payments",
-        "delta": -1,
-        "now": 6
       },
       {
         "name": "Vertical SaaS",
@@ -2202,19 +2109,19 @@
         "now": 1
       },
       {
+        "name": "Fintech & payments",
+        "delta": -2,
+        "now": 5
+      },
+      {
         "name": "Cybersecurity",
         "delta": -3,
         "now": 3
       },
       {
         "name": "Crypto & digital assets",
-        "delta": -4,
-        "now": 5
-      },
-      {
-        "name": "Healthcare & bio AI",
-        "delta": -8,
-        "now": 10
+        "delta": -5,
+        "now": 4
       },
       {
         "name": "Energy & climate",
@@ -2222,9 +2129,14 @@
         "now": 1
       },
       {
+        "name": "Healthcare & bio AI",
+        "delta": -9,
+        "now": 9
+      },
+      {
         "name": "Applied / horizontal AI",
-        "delta": -36,
-        "now": 67
+        "delta": -38,
+        "now": 65
       }
     ]
   }
