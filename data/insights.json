@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "count": 104,
   "summary": "",
   "kpis": {
@@ -1589,7 +1589,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-12-04",
+    "since": "2026-12-05",
     "tw": [
       {
         "name": "Financial back-office & compliance AI",
@@ -1615,6 +1615,11 @@
         "name": "Data infrastructure",
         "delta": 0,
         "now": 2
+      },
+      {
+        "name": "HR & workforce",
+        "delta": 0,
+        "now": 1
       },
       {
         "name": "Marketing & creative AI",
@@ -1652,11 +1657,6 @@
         "now": 3
       },
       {
-        "name": "HR & workforce",
-        "delta": -1,
-        "now": 1
-      },
-      {
         "name": "Applied AI agents",
         "delta": -2,
         "now": 8
@@ -1683,7 +1683,7 @@
       },
       {
         "name": "Healthcare & bio AI",
-        "delta": -11,
+        "delta": -10,
         "now": 5
       },
       {
