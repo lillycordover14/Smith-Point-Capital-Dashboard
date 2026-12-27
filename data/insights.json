@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-26",
-  "count": 104,
+  "generated": "2026-12-27",
+  "count": 102,
   "summary": "",
   "kpis": {
     "strongest_theme": "Applied AI agents",
-    "total_raises": 104,
-    "early_raises": 48,
-    "total_cap_m": 7570,
-    "early_cap_m": 1340,
+    "total_raises": 102,
+    "early_raises": 46,
+    "total_cap_m": 7437,
+    "early_cap_m": 1246,
     "stage_counts": {
       "Seed": 28,
-      "Series A": 20,
+      "Series A": 18,
       "Series B": 14,
       "Series C": 1,
       "Series D": 3,
@@ -969,33 +969,21 @@
       "stage": "Seed"
     },
     {
-      "company": "Float",
-      "amount_m": 85,
-      "date": "2026-06-29",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVNfMlZ3TVNneHRzbHZtbm1ERHY0Vnd1YkhpUlJUWlM0N2dKMDlhWnZWb0FzZ0J0ZW94OG1rRjAxYmlwdHk3OS1PVVJFS2FqNHVxLXlKenFFd1p5T01HcTFKUjZxUlVPbFpZUzZDRzNrdl9DNWNQak9PY3hXSUd2RkNRYw?oc=5",
-      "investors": [
-        "Inovia Capital"
-      ],
-      "theme": "Fintech & payments",
-      "stage": "Venture"
-    },
-    {
       "company": "Straiker",
       "amount_m": 64,
       "date": "2026-06-29",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGxUWmRMTXkxMmZDN0FQa2tRNTFWd1RsMzNiV3VoblR2c0wtandRVkgtTWY3UjNkUW9iQkJrNjMxd0thZDNJeU1hZlg5VkFqSTAyRHNmYjV2N2xMOWVXR0lwWjZid2wxOFl3dFE1ZXFzZDZfYjJDX0tJMXU0bHZSczFWOTRCSkhYQWdXN2kzOTJWUGxKLTJjOVM4NHZJVjlhV0tPbjkxb1l2d3pMcjhNanFCN1Nha0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDhLRVJtQ1lqU3ByMENPQzNmSHlaam9Lc1J2U1FTdFhyT2JrZ050MXBocmk5OGJ4Zlg3UFVuYk1lZVdubTIzS2lxOXV6aVZfYnA3bnZQUTV2clh0c0NVclg1RnBuM1YxNHJzeG5EZjdMM2NuX010a1owSlMtWFNxbTNiZ2JZbXBmQXQweg?oc=5",
       "investors": [
-        "Bain Capital Ventures",
-        "Lightspeed"
+        "Bain Capital Ventures"
       ],
       "theme": "Agent-native infra",
-      "stage": "Series A"
+      "stage": "Venture"
     },
     {
       "company": "Pocket",
-      "amount_m": 11,
+      "amount_m": null,
       "date": "2026-06-29",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXFJMXU2UWUwZkNnWFlGYlgzV0U0YjFsSjBQd0ZGN05WUDhoWmp2dUNFaDR3QlFhNmJXN1VkaV90T2dpMm53ZV9KN1I1MVRmbnZjX0J3WTRva2JYMjYwUy1OdjJUcnlfNDBqOXQ4cEJKTjdibDJudTVYVENWTWJSdmtCcjFDaTFhUHdGdDUteFZMWHFVVFgtVlJn?oc=5",
+      "link": "https://www.accel.com/news/portfolio",
       "investors": [
         "Accel"
       ],
@@ -1015,9 +1003,9 @@
     },
     {
       "company": "Tombot",
-      "amount_m": 7,
+      "amount_m": null,
       "date": "2026-06-25",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWZqVnB4VzlBUVVLU3NobnNiajRoRFZucUljaG5fcGF0TVdIYmRaeU9YYWNFNzlFM0NCekl2Qm1qZF9WcWdUU1BUeXZ3dkhEOXFQTUExMVB3Y25jZVRYSUQ1cWZiQ2JtWU1Qa1UyTHdQQkpORXE1OVJ5dU9tb0ZmSWdGaU4wMGhiMC1zQUVRNWRXMzMxaVh3T2FYNnBiSUNwQ3V5azhHR0JsemVZOTdLdA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3OGMxYlIzRGdLMkUxRnVjaUV5NXRwTmlPY253N2RVdkNXMndIV1AwYXJCTm5DV3hvSWd0enNKdUwxMGphV1JyM0QxZUZ1RkVEUGpqZXZTM3RFNTRTMy1jbTRUZXBVN280emtHbTliaEpJTHA2bUdGdEE2Wl8?oc=5",
       "investors": [
         "Caduceus Capital Partners"
       ],
@@ -1046,17 +1034,6 @@
       ],
       "theme": "Crypto & digital assets",
       "stage": "Venture"
-    },
-    {
-      "company": "Sandstone",
-      "amount_m": 30,
-      "date": "2026-06-09",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5b2lGaVR4MThTdnNHc0dLZnJ6ZHR1SzBzckFvNFRoVkR0WldfcVZ3R3JOUkxuTmJPYTNlQUlaTmYtYWdzLW9CQTV0aDJVd3hkWFVUR3M4SEU?oc=5",
-      "investors": [
-        "Lightspeed"
-      ],
-      "theme": "Legal AI",
-      "stage": "Series A"
     },
     {
       "company": "Generalist AI",
@@ -1142,16 +1119,6 @@
       ]
     },
     {
-      "theme": "Fintech & payments",
-      "count": 4,
-      "examples": [
-        "Rivero",
-        "Archa",
-        "Ramp",
-        "Float"
-      ]
-    },
-    {
       "theme": "AI compute & models",
       "count": 3,
       "examples": [
@@ -1167,6 +1134,15 @@
         "Augur",
         "Reach Security",
         "Azul"
+      ]
+    },
+    {
+      "theme": "Fintech & payments",
+      "count": 3,
+      "examples": [
+        "Rivero",
+        "Archa",
+        "Ramp"
       ]
     },
     {
@@ -1253,20 +1229,13 @@
       "examples": [
         "Axle Energy"
       ]
-    },
-    {
-      "theme": "Legal AI",
-      "count": 1,
-      "examples": [
-        "Sandstone"
-      ]
     }
   ],
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
       "count": 48,
-      "cap_m": 3920,
+      "cap_m": 3913,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1280,7 +1249,7 @@
     {
       "theme": "Applied AI agents",
       "count": 8,
-      "cap_m": 155,
+      "cap_m": 144,
       "examples": [
         "Zenzap",
         "Swamp Club",
@@ -1332,18 +1301,6 @@
       "top_stage": "Seed"
     },
     {
-      "theme": "Fintech & payments",
-      "count": 4,
-      "cap_m": 1946,
-      "examples": [
-        "Rivero",
-        "Archa",
-        "Ramp",
-        "Float"
-      ],
-      "top_stage": "Series A"
-    },
-    {
       "theme": "AI compute & models",
       "count": 3,
       "cap_m": 434,
@@ -1364,6 +1321,17 @@
         "Azul"
       ],
       "top_stage": "Seed"
+    },
+    {
+      "theme": "Fintech & payments",
+      "count": 3,
+      "cap_m": 1861,
+      "examples": [
+        "Rivero",
+        "Archa",
+        "Ramp"
+      ],
+      "top_stage": "Series A"
     },
     {
       "theme": "Vertical SaaS",
@@ -1525,22 +1493,6 @@
       "fund": "Lightspeed",
       "picks": [
         {
-          "company": "Sandstone",
-          "stage": "Series A",
-          "amount_m": 30,
-          "date": "2026-06-29",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5b2lGaVR4MThTdnNHc0dLZnJ6ZHR1SzBzckFvNFRoVkR0WldfcVZ3R3JOUkxuTmJPYTNlQUlaTmYtYWdzLW9CQTV0aDJVd3hkWFVUR3M4SEU?oc=5",
-          "theme": "Legal AI"
-        },
-        {
-          "company": "Straiker",
-          "stage": "Series A",
-          "amount_m": 64,
-          "date": "2026-06-29",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGxUWmRMTXkxMmZDN0FQa2tRNTFWd1RsMzNiV3VoblR2c0wtandRVkgtTWY3UjNkUW9iQkJrNjMxd0thZDNJeU1hZlg5VkFqSTAyRHNmYjV2N2xMOWVXR0lwWjZid2wxOFl3dFE1ZXFzZDZfYjJDX0tJMXU0bHZSczFWOTRCSkhYQWdXN2kzOTJWUGxKLTJjOVM4NHZJVjlhV0tPbjkxb1l2d3pMcjhNanFCN1Nha0E?oc=5",
-          "theme": "Agent-native infra"
-        },
-        {
           "company": "Helsing",
           "stage": "Venture",
           "amount_m": 1800,
@@ -1557,7 +1509,7 @@
           "theme": "Applied / horizontal AI"
         }
       ],
-      "early": 2
+      "early": 0
     },
     {
       "fund": "Bessemer",
@@ -1589,7 +1541,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-12-05",
+    "since": "2026-12-06",
     "tw": [
       {
         "name": "Financial back-office & compliance AI",
@@ -1637,14 +1589,14 @@
         "now": 1
       },
       {
-        "name": "Legal AI",
-        "delta": 0,
-        "now": 1
-      },
-      {
         "name": "Physical AI & robotics",
         "delta": -1,
         "now": 8
+      },
+      {
+        "name": "Cybersecurity",
+        "delta": -1,
+        "now": 3
       },
       {
         "name": "Vertical SaaS",
@@ -1662,14 +1614,9 @@
         "now": 8
       },
       {
-        "name": "Cybersecurity",
-        "delta": -2,
-        "now": 3
-      },
-      {
         "name": "Fintech & payments",
-        "delta": -3,
-        "now": 4
+        "delta": -4,
+        "now": 3
       },
       {
         "name": "Energy & climate",
@@ -1683,12 +1630,12 @@
       },
       {
         "name": "Healthcare & bio AI",
-        "delta": -10,
+        "delta": -9,
         "now": 5
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -45,
+        "delta": -44,
         "now": 48
       }
     ]
