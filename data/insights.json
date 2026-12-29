@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-28",
-  "count": 99,
+  "generated": "2026-12-29",
+  "count": 95,
   "summary": "",
   "kpis": {
     "strongest_theme": "Applied AI agents",
-    "total_raises": 99,
-    "early_raises": 45,
-    "total_cap_m": 7349,
-    "early_cap_m": 1233,
+    "total_raises": 95,
+    "early_raises": 44,
+    "total_cap_m": 7247,
+    "early_cap_m": 1168,
     "stage_counts": {
       "Seed": 27,
-      "Series A": 18,
-      "Series B": 13,
+      "Series A": 17,
+      "Series B": 12,
       "Series C": 1,
       "Series D": 3,
-      "Venture": 31
+      "Venture": 29
     }
   },
   "raises": [
@@ -881,59 +881,23 @@
       "company": "TwelveLabs",
       "amount_m": 100,
       "date": "2026-07-01",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMEM1TmdMSUpZVVBCUjNZeTVIbTVoYjFtd252eEZBb0libkM5YWtJNHJtQTlTckJPTHRFdTUyLUh6aVJkU3Rma0tKODQ3Qy1qZE9FX2J0RE00OTYyTFBDYUtIdGFmLTVTRXJXTURuazZtTGdoLTg0NFd1ekladTQzcEpVMWJhTDFIWDZaUzBoOXRXRmFYY0JEaUd6cFZabVBLbVB0WHU3Y0RWTW1LUWFaVTFNMHF2aXR0T2xwSWJ5ZkRwNzRrYVZDcVNPUkpWY1dZOGc5OUhEeFJCLWdKdWRfT3lScE42Rktwdnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDJ0SURnTTRXT2FpdGhYU2tmUk5LOVdTVl9hZ3Rod2g0NnlwZWRyOTJOMDR6aWZLaGU0ZE5HV01fdC1hY18wTmc5eHozNWJqUUd1UzBxZ1g2VURiS2NuVVVTU1RCTG9CVlNfaUJvQjlYMTEwMW16TEV3WEF3SEpwWU9MTHBGNF9XRDdSUFhZbVVZMFVxYTAwS0FmdzQ3UHFQcEE?oc=5",
       "investors": [
-        "New Enterprise Associates",
-        "Radical Ventures"
+        "New Enterprise Associates"
       ],
       "theme": "Applied / horizontal AI",
-      "stage": "Series B"
+      "stage": "Venture"
     },
     {
       "company": "Venice",
       "amount_m": 65,
       "date": "2026-07-01",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORTMzVlNyMVRpNEpFbVU0RFd2M1h0QUZVTVNfbHNudFNtcWdqa3VEVW1jbzhpbHNXQUNSWDRqY2lrTWpnS0FNUUIySDZRdkQ5VEhGcmFERi1HVXJ4RXhwcFg1YjBNdG1KN0w3ZkprdHRwemVUdVo2MTZtZXVyVm51N0h3Y2EwR2M4aVR3MHF0SXQ4d2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0xtaG94ZnhBT05aZHZNZ2pDQ0tITDFEcm1ENTdyY3FNcUgyZnRnQjE1eU80cEZmYnhibklPMGUtbXd1ZW95U3NtaTBuUmM3SnR1cmlQX3cyN1BhUHpUWktFcmxLb1duZ1pIVmlKM2xUdS1UbkNzSGUtVjd6U1hTN0FrckFyZFdKNjJZLU1pdExMem0wRkU5RFFYU1o3QQ?oc=5",
       "investors": [
         "North Island Ventures"
       ],
       "theme": "Applied / horizontal AI",
       "stage": "Series A"
-    },
-    {
-      "company": "Venice AI",
-      "amount_m": 65,
-      "date": "2026-07-01",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3pZS2c2TmVvTEpRemJyR3g0R1V3eWMxdTZILTJqbEh1dmhaS3NCMTBHTVVoUVJfSEVQNThvdEsycGFpUllYQ1pDb1UtVWtiNW9NdnRTcmdvbzZFNlJLSzBmVFdDVl9EZjJHamRtYmhhSnhsSFVwdzN6Z0tSLU5MaGtfdmNIc0J3bGpBdUZ4bDVlUkM4bkk1SnBma01NdGpoMUEyejF2bzVEei1yenc?oc=5",
-      "investors": [
-        "Dragonfly - The Block",
-        "First Round",
-        "North Island Ventures"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Series A"
-    },
-    {
-      "company": "Humble Robotics",
-      "amount_m": 24,
-      "date": "2026-07-01",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWWZUMkR1eTFvWnNKSjF1TDdZZVJEYU13Qll6ZmZmbF9VRm5JNldEeTA1cy1BeGlfYTdUaEQxT2VOOWY1dG1STUZvSDZrYkNNeUNVQnJ5Z193UVVBaTVyZHA1TkMyX0ZvU1RGSjI5OFpaaEJ2VHRSbTJtOGhVbHZKcHBmckFIV0x4UW1LaHgtQ2VjbTh3MDZuX1VacW1talhkX2xQSlBiSURnRHpBMmR4ZURsaHNucWJrQVVJRUhoNzlZNnR6bURUc0JfMVBjd0RCQ2ZVZDdnbkpVTDJrT1N5VEhhQ2c2Zw?oc=5",
-      "investors": [
-        "Eclipse Capital"
-      ],
-      "theme": "Physical AI & robotics",
-      "stage": "Venture"
-    },
-    {
-      "company": "Integral",
-      "amount_m": null,
-      "date": "2026-07-01",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1nSzRsMmkyWWRGZXlJZ2tuLXBQcFJGSk9sZ2hHWnBGMnNBLWRxS2pCZDgxcnl2aFRLZXM4NFNMSWlLX1NBN3lEb1BTalkxclp2N3g3VU1mX3VEWW9nd0dlUUpHVzdZNDNOMG9GbXJOU3RCYXVFWUpUUEJHaVJTTGFTQTdNUUpTc1Y1ZkM1WEdQMW41SngyYlk1ZHVYWk5WTE1RQkdkOG1wRnlUaktiLWo2OFRmNmZqTlVQdkRnU0ExS3FiQld1LVlobXNkQ1Z6dUpvV2V0TTJUTGc?oc=5",
-      "investors": [
-        "GreatPoint Ventures"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
     },
     {
       "company": "1001",
@@ -945,17 +909,6 @@
       ],
       "theme": "Applied / horizontal AI",
       "stage": "Series A"
-    },
-    {
-      "company": "Queue",
-      "amount_m": 13,
-      "date": "2026-06-30",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVE9XYURIWi1rSGV5bkFKSkpHNE9kc2hVTDlITGpTNEtGMmhYeXJaLXVhejZuZUV1Z3NZbURsRm0tS09xY1FMZG9MdDRjTEUwQktfM05UNl9wWm1aVWV1OTBCU0tqR21TYklKaDB6RGdJVVJIRkpjdjJaRUxySXJHYTdkMFJXMXRYT0dF0gGQAUFVX3lxTFBzd09zMDNQZy1SSTlrMmhkWlVLV0IybFRrNk5ncHBlbGwzQlhLTTc4eU5NLTl3NnUzQThjenhpTzJxMUhlNGdXZUxFbGZpbVlPVkNJTFdzV3piUTZ1WGlrT2ZXbi1ROGwyM1dCMk5fcmZlM20wbHNnR0VfaW9Na3BVaVdYLXB3b0NPbHd5MlZCbQ?oc=5",
-      "investors": [
-        "Riot Ventures"
-      ],
-      "theme": "Physical AI & robotics",
-      "stage": "Venture"
     },
     {
       "company": "Pocket",
@@ -1029,7 +982,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 46,
+      "count": 44,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1053,7 +1006,7 @@
     },
     {
       "theme": "Physical AI & robotics",
-      "count": 8,
+      "count": 6,
       "examples": [
         "Forgepoint",
         "Evos",
@@ -1200,8 +1153,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 46,
-      "cap_m": 3889,
+      "count": 44,
+      "cap_m": 3824,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1228,8 +1181,8 @@
     },
     {
       "theme": "Physical AI & robotics",
-      "count": 8,
-      "cap_m": 188,
+      "count": 6,
+      "cap_m": 151,
       "examples": [
         "Forgepoint",
         "Evos",
@@ -1484,7 +1437,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-12-06",
+    "since": "2026-12-08",
     "tw": [
       {
         "name": "Financial back-office & compliance AI",
@@ -1493,6 +1446,11 @@
       },
       {
         "name": "AI compute & models",
+        "delta": 0,
+        "now": 3
+      },
+      {
+        "name": "Vertical SaaS",
         "delta": 0,
         "now": 3
       },
@@ -1532,17 +1490,7 @@
         "now": 1
       },
       {
-        "name": "Physical AI & robotics",
-        "delta": -1,
-        "now": 8
-      },
-      {
         "name": "Cybersecurity",
-        "delta": -1,
-        "now": 3
-      },
-      {
-        "name": "Vertical SaaS",
         "delta": -1,
         "now": 3
       },
@@ -1557,29 +1505,34 @@
         "now": 2
       },
       {
+        "name": "Physical AI & robotics",
+        "delta": -3,
+        "now": 6
+      },
+      {
         "name": "Fintech & payments",
-        "delta": -4,
+        "delta": -3,
         "now": 3
       },
       {
         "name": "Energy & climate",
-        "delta": -6,
+        "delta": -3,
         "now": 1
       },
       {
         "name": "Crypto & digital assets",
-        "delta": -7,
+        "delta": -6,
         "now": 2
       },
       {
         "name": "Healthcare & bio AI",
-        "delta": -9,
+        "delta": -8,
         "now": 5
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -46,
-        "now": 46
+        "delta": -42,
+        "now": 44
       }
     ]
   }
