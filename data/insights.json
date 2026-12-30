@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29",
-  "count": 95,
+  "generated": "2026-12-30",
+  "count": 93,
   "summary": "",
   "kpis": {
     "strongest_theme": "Applied AI agents",
-    "total_raises": 95,
+    "total_raises": 93,
     "early_raises": 44,
-    "total_cap_m": 7247,
+    "total_cap_m": 7122,
     "early_cap_m": 1168,
     "stage_counts": {
       "Seed": 27,
@@ -14,7 +14,7 @@
       "Series B": 12,
       "Series C": 1,
       "Series D": 3,
-      "Venture": 29
+      "Venture": 27
     }
   },
   "raises": [
@@ -867,28 +867,6 @@
       "stage": "Venture"
     },
     {
-      "company": "Integral Privacy Technologies",
-      "amount_m": 25,
-      "date": "2026-07-02",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaE42Zmo3ZWpvS3Q2NFdpTWJrQlNtckVFQUZRWXRQeC03WjlEQXIzNGc5c183MkVYQTJnSTFpOU9Sb0NmOUo1ZXZlTlI3N0J4MUxqMWVHVnhpS0NwdUZLMERkNG1ta0tCT0swNVA2VlZacmRYTzltOFFZY05LUkVpeHJ1cURVTFNscjdFcC14Q0g3YnhqOXRDaFNn?oc=5",
-      "investors": [
-        "GreatPoint Ventures"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
-      "company": "TwelveLabs",
-      "amount_m": 100,
-      "date": "2026-07-01",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDJ0SURnTTRXT2FpdGhYU2tmUk5LOVdTVl9hZ3Rod2g0NnlwZWRyOTJOMDR6aWZLaGU0ZE5HV01fdC1hY18wTmc5eHozNWJqUUd1UzBxZ1g2VURiS2NuVVVTU1RCTG9CVlNfaUJvQjlYMTEwMW16TEV3WEF3SEpwWU9MTHBGNF9XRDdSUFhZbVVZMFVxYTAwS0FmdzQ3UHFQcEE?oc=5",
-      "investors": [
-        "New Enterprise Associates"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
       "company": "Venice",
       "amount_m": 65,
       "date": "2026-07-01",
@@ -982,7 +960,7 @@
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 44,
+      "count": 42,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1153,8 +1131,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 44,
-      "cap_m": 3824,
+      "count": 42,
+      "cap_m": 3699,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1531,8 +1509,8 @@
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -42,
-        "now": 44
+        "delta": -44,
+        "now": 42
       }
     ]
   }
