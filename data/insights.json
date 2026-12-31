@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-30",
-  "count": 93,
+  "generated": "2026-12-31",
+  "count": 89,
   "summary": "",
   "kpis": {
     "strongest_theme": "Applied AI agents",
-    "total_raises": 93,
+    "total_raises": 89,
     "early_raises": 44,
-    "total_cap_m": 7122,
+    "total_cap_m": 6289,
     "early_cap_m": 1168,
     "stage_counts": {
       "Seed": 27,
       "Series A": 17,
       "Series B": 12,
       "Series C": 1,
-      "Series D": 3,
-      "Venture": 27
+      "Series D": 2,
+      "Venture": 24
     }
   },
   "raises": [
@@ -856,17 +856,6 @@
       "stage": "Venture"
     },
     {
-      "company": "Engram",
-      "amount_m": 98,
-      "date": "2026-07-03",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hdUNHWXNHblRpY09JVlA1VzlSdUNTYU9pYTZtQmkzdExvOU1WckJHS1NUMmpCUmpzSXBCVHFfUnN1SVY3UF9ZY0R6ZGwyUTBIaDZuV0hKNWtPX2k1RFpZd2MwSmhlc0FjczV6bFlFQ1liV28?oc=5",
-      "investors": [
-        "General Catalyst"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
       "company": "Venice",
       "amount_m": 65,
       "date": "2026-07-01",
@@ -920,47 +909,12 @@
       ],
       "theme": "Applied / horizontal AI",
       "stage": "Venture"
-    },
-    {
-      "company": "Morpho",
-      "amount_m": 175,
-      "date": "2026-06-09",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWkN3R1p2OTFBY2U1Y0ZRR0hmSjZMT01Kb3ZkN3h3UEM0MjktUFFHb1JadkJOLUZ5a1dFMGFmMWRnYXo2eUpjdXlGRllvMXZEcWZaRDUwN2FZcnloRm9sRHdURXc3SVZUaElwakpBUVVkYmJYVmRpSnJiSU13X0RBRlFQRQ?oc=5",
-      "investors": [
-        "Paradigm",
-        "a16z"
-      ],
-      "theme": "Crypto & digital assets",
-      "stage": "Venture"
-    },
-    {
-      "company": "Generalist AI",
-      "amount_m": 400,
-      "date": "2026-06-04",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTLTJuUnkyMnBLZ1A4ZlIwbmdIbHYzZkJGdWhtVGFodENvS2I2ZVdfZ18zT0lyV0FuZWZ4blAyZkNWbWF5cWRiT19RazBYbjN0anBRUE12SnRaTERBcHJYbW52YzI1djhmQ0lmMXpaN2RXd1k?oc=5",
-      "investors": [
-        "Nvidia - qz.com",
-        "Radical Ventures"
-      ],
-      "theme": "Applied / horizontal AI",
-      "stage": "Venture"
-    },
-    {
-      "company": "Rogo",
-      "amount_m": 160,
-      "date": "2026-04-29",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUk9ib0lycl9zeWFHUS1tcGdtcEYzMm91WlBfS0haSEd3UGl1OVlzV2JydDNLcS1IajM4Sks1YXZBeDNlMzVDSjhjSHE4ektwbklmV0lWdTVNc2ZMbm80cE51bjM3dmFPR1RVM2FJV05fN1IzeEVEQ3dDV3pKTGNlWGpETzI5XzU5WGpUb05jam1tMjQ5ZWZlczR2VG5rOXRScGVSRy1OcXJRZw?oc=5",
-      "investors": [
-        "Kleiner Perkins"
-      ],
-      "theme": "Agent-native infra",
-      "stage": "Series D"
     }
   ],
   "themes": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 42,
+      "count": 40,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1077,22 +1031,6 @@
       ]
     },
     {
-      "theme": "Agent-native infra",
-      "count": 2,
-      "examples": [
-        "Pigment",
-        "Rogo"
-      ]
-    },
-    {
-      "theme": "Crypto & digital assets",
-      "count": 2,
-      "examples": [
-        "KorProtocol",
-        "Morpho"
-      ]
-    },
-    {
       "theme": "HR & workforce",
       "count": 1,
       "examples": [
@@ -1114,10 +1052,24 @@
       ]
     },
     {
+      "theme": "Agent-native infra",
+      "count": 1,
+      "examples": [
+        "Pigment"
+      ]
+    },
+    {
       "theme": "Insurance / insurtech",
       "count": 1,
       "examples": [
         "TODAY"
+      ]
+    },
+    {
+      "theme": "Crypto & digital assets",
+      "count": 1,
+      "examples": [
+        "KorProtocol"
       ]
     },
     {
@@ -1131,8 +1083,8 @@
   "emerging": [
     {
       "theme": "Applied / horizontal AI",
-      "count": 42,
-      "cap_m": 3699,
+      "count": 40,
+      "cap_m": 3201,
       "examples": [
         "duvo.ai",
         "Tamr",
@@ -1274,20 +1226,6 @@
   ],
   "investor_signal": [
     {
-      "fund": "a16z",
-      "picks": [
-        {
-          "company": "Morpho",
-          "stage": "Venture",
-          "amount_m": 175,
-          "date": "2026-07-03",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWkN3R1p2OTFBY2U1Y0ZRR0hmSjZMT01Kb3ZkN3h3UEM0MjktUFFHb1JadkJOLUZ5a1dFMGFmMWRnYXo2eUpjdXlGRllvMXZEcWZaRDUwN2FZcnloRm9sRHdURXc3SVZUaElwakpBUVVkYmJYVmRpSnJiSU13X0RBRlFQRQ?oc=5",
-          "theme": "Crypto & digital assets"
-        }
-      ],
-      "early": 0
-    },
-    {
       "fund": "Accel",
       "picks": [
         {
@@ -1415,7 +1353,7 @@
     }
   ],
   "momentum": {
-    "since": "2026-12-08",
+    "since": "2026-12-10",
     "tw": [
       {
         "name": "Financial back-office & compliance AI",
@@ -1478,14 +1416,14 @@
         "now": 8
       },
       {
-        "name": "Agent-native infra",
+        "name": "Physical AI & robotics",
         "delta": -2,
-        "now": 2
+        "now": 6
       },
       {
-        "name": "Physical AI & robotics",
-        "delta": -3,
-        "now": 6
+        "name": "Energy & climate",
+        "delta": -2,
+        "now": 1
       },
       {
         "name": "Fintech & payments",
@@ -1493,24 +1431,24 @@
         "now": 3
       },
       {
-        "name": "Energy & climate",
+        "name": "Agent-native infra",
         "delta": -3,
         "now": 1
       },
       {
         "name": "Crypto & digital assets",
-        "delta": -6,
-        "now": 2
+        "delta": -5,
+        "now": 1
       },
       {
         "name": "Healthcare & bio AI",
-        "delta": -8,
+        "delta": -7,
         "now": 5
       },
       {
         "name": "Applied / horizontal AI",
-        "delta": -44,
-        "now": 42
+        "delta": -38,
+        "now": 40
       }
     ]
   }
